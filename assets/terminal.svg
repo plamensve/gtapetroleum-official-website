@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="740" viewBox="0 0 970 740" fill="none" role="img" aria-labelledby="ti de">
+<title id="ti">Петролна база</title><desc id="de">Стилизирана техническа илюстрация на резервоари, тръбопроводи и автоцистерна.</desc>
+<defs>
+ <linearGradient id="ground" x1="180" y1="455" x2="683" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#28574B"/><stop offset="1" stop-color="#092B27"/></linearGradient>
+ <linearGradient id="tank" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6EA38A"/><stop offset=".2" stop-color="#B0D5BA"/><stop offset=".47" stop-color="#D2E8C9"/><stop offset=".75" stop-color="#7BAB91"/><stop offset="1" stop-color="#4F856D"/></linearGradient>
+ <linearGradient id="tankShade" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#E9F1D6"/><stop offset="1" stop-color="#9FC5A8"/></linearGradient>
+ <linearGradient id="darkgreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3D8A68"/><stop offset="1" stop-color="#1C553F"/></linearGradient>
+ <linearGradient id="pipe" x1="0" x2="1"><stop stop-color="#C9E89F"/><stop offset=".4" stop-color="#769F76"/><stop offset="1" stop-color="#C9E89F"/></linearGradient>
+ <filter id="shadow" x="-35%" y="-35%" width="170%" height="180%"><feGaussianBlur stdDeviation="11"/></filter>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" stroke="#A2CCA2" stroke-opacity=".12" stroke-width="1"/></pattern>
+</defs>
+<ellipse cx="517" cy="621" rx="375" ry="74" fill="#011B16" opacity=".48" filter="url(#shadow)"/>
+<circle cx="488" cy="356" r="290" stroke="#B6DB9A" stroke-opacity=".16" stroke-dasharray="3 12" stroke-width="1.5"/>
+<circle cx="488" cy="356" r="227" stroke="#B6DB9A" stroke-opacity=".11"/>
+<path d="M105 544L502 376L889 532L483 704L105 544Z" fill="url(#ground)" stroke="#82B88C" stroke-opacity=".45" stroke-width="2"/>
+<path d="M105 544L483 704V716L105 556V544Z" fill="#0A251F"/>
+<path d="M483 704L889 532V545L483 716V704Z" fill="#124132"/>
+<path d="M124 547L503 388L870 532L482 694L124 547Z" fill="url(#grid)" opacity=".6"/>
+<!-- Service lane / industrial lines -->
+<path d="M179 565L556 417M245 593L625 445M310 623L690 474M374 651L755 502" stroke="#8ABD8B" stroke-opacity=".2" stroke-width="2"/>
+<path d="M151 530L513 669M202 505L567 646M254 483L625 620M302 465L683 593M357 442L742 565" stroke="#8ABD8B" stroke-opacity=".18" stroke-width="2"/>
+<!-- Rear pipes and infrastructure -->
+<path d="M244 446L540 328L771 426" stroke="#9BC59F" stroke-opacity=".65" stroke-width="13" stroke-linecap="round"/>
+<path d="M244 446L540 328L771 426" stroke="#D3E5B0" stroke-opacity=".78" stroke-width="4" stroke-linecap="round"/>
+<path d="M250 450V480M410 385V418M591 352V388M767 427V460" stroke="#B6D7AF" stroke-width="8"/>
+<path d="M250 450V480M410 385V418M591 352V388M767 427V460" stroke="#315D4A" stroke-width="3"/>
+<path d="M284 433L284 378L327 360L327 417" stroke="#A9D18D" stroke-width="7"/>
+<path d="M290 381L323 367" stroke="#E3EFC2" stroke-width="3"/>
+<!-- Rear tower -->
+<path d="M629 282L677 258L726 281V420L678 446L629 420V282Z" fill="#285E4C" stroke="#98C5A2" stroke-width="3"/>
+<path d="M629 282L677 258L726 281L678 306L629 282Z" fill="#548A6C" stroke="#A4D3A3" stroke-width="3"/>
+<path d="M642 321L677 339L714 320M642 348L677 368L714 349M642 376L677 395L714 376" stroke="#B4D3A9" stroke-opacity=".46" stroke-width="3"/>
+<path d="M677 307V446" stroke="#92B89B" stroke-width="3"/>
+<path d="M639 280V240M716 281V240" stroke="#A2C99F" stroke-width="5"/>
+<path d="M639 240H716" stroke="#C1E29F" stroke-width="5"/>
+<!-- Tank cluster left -->
+<path d="M211 317L211 462C211 480 262 498 314 498C366 498 416 480 416 462V317Z" fill="url(#tank)" stroke="#A5D3AB" stroke-width="3"/>
+<ellipse cx="313.5" cy="317" rx="102.5" ry="34" fill="url(#tankShade)" stroke="#E4F2D4" stroke-width="3"/>
+<ellipse cx="313.5" cy="317" rx="78" ry="24" stroke="#7FAE8A" stroke-opacity=".6" stroke-width="2"/>
+<ellipse cx="313.5" cy="327" rx="23" ry="7" fill="#7DA58B" opacity=".6"/>
+<path d="M211 386C211 406 261 422 313 422C365 422 416 407 416 386M211 444C211 464 261 480 313 480C365 480 416 464 416 444" stroke="#417F64" stroke-opacity=".8" stroke-width="4"/>
+<path d="M241 334V475M268 345V488M365 347V490M390 336V475" stroke="#E6F3C8" stroke-opacity=".42" stroke-width="3"/>
+<!-- Tank cluster right -->
+<path d="M473 259V441C473 462 525 479 583 479S695 461 695 441V259Z" fill="url(#tank)" stroke="#B1D7AF" stroke-width="3"/>
+<ellipse cx="584" cy="259" rx="111" ry="38" fill="url(#tankShade)" stroke="#F0F6D6" stroke-width="3"/>
+<ellipse cx="584" cy="259" rx="86" ry="28" stroke="#7FAE8A" stroke-width="2" opacity=".6"/>
+<path d="M473 332C473 355 527 372 583 372S695 354 695 332M473 400C473 422 527 439 583 439S695 421 695 400" stroke="#4E8B6B" stroke-opacity=".86" stroke-width="4"/>
+<path d="M503 278V463M530 285V474M637 288V472M665 275V466" stroke="#F3FFDC" stroke-opacity=".36" stroke-width="4"/>
+<path d="M584 231V201M535 213H633M552 231V201M616 233V201" stroke="#C0DBAA" stroke-width="4"/>
+<path d="M552 203H616" stroke="#EDF6CD" stroke-width="3"/>
+<!-- Tank front -->
+<path d="M322 409V536C322 560 378 579 450 579S579 560 579 536V409Z" fill="url(#tank)" stroke="#B5D9AE" stroke-width="3"/>
+<ellipse cx="450.5" cy="409" rx="128.5" ry="45" fill="url(#tankShade)" stroke="#EAF5D0" stroke-width="3"/>
+<ellipse cx="450.5" cy="409" rx="99" ry="33" stroke="#6B9E80" stroke-opacity=".68" stroke-width="2"/>
+<path d="M322 476C322 500 377 523 450 523S579 503 579 476M322 527C322 553 377 570 450 570S579 552 579 527" stroke="#4B8569" stroke-width="4"/>
+<path d="M357 429V562M392 443V576M513 441V570M545 430V561" stroke="#F0FFDA" stroke-opacity=".35" stroke-width="4"/>
+<ellipse cx="449" cy="408" rx="29" ry="10" fill="#85AE8E" opacity=".65"/>
+<path d="M449 402V371M418 371H480" stroke="#E6EEC2" stroke-width="6" stroke-linecap="round"/>
+<path d="M385 544H507" stroke="#C0E28D" stroke-width="4" stroke-dasharray="4 8" stroke-linecap="round"/>
+<!-- Walkways and pipelines -->
+<path d="M198 505L312 545L429 497L679 596" stroke="#0A3B31" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198 500L312 540L429 492L679 591" stroke="url(#pipe)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M198 500L312 540L429 492L679 591" stroke="#D9ECB3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M241 521V551M351 525V561M523 529V560M633 573V614" stroke="#77AA89" stroke-width="7"/>
+<!-- Truck / tanker road -->
+<path d="M501 620L797 501L853 525L552 650Z" fill="#09231E" opacity=".68"/>
+<g transform="translate(498 480)">
+ <path d="M9 53L165 -10L249 24L94 90L9 53Z" fill="#103B2F" opacity=".66"/>
+ <path d="M12 49L166 -12L223 13L69 74L12 49Z" fill="#D1E4BC" stroke="#EAF5CF" stroke-width="3"/>
+ <path d="M17 37L161 -20C182 -28 197 -17 203 -4C210 10 203 26 184 34L56 83C35 91 19 80 13 67C8 55 8 44 17 37Z" fill="#79A98D" stroke="#D8E9BB" stroke-width="4"/>
+ <path d="M29 40L161 -14C178 -20 192 -10 196 0C201 12 193 25 176 31L54 76" stroke="#E5F3CD" stroke-width="5" stroke-linecap="round"/>
+ <path d="M77 21L96 64M119 6L139 48M162 -9L182 33" stroke="#3F8263" stroke-width="5"/>
+ <path d="M38 81L113 110L260 48L219 18L219 67L121 112L63 97Z" fill="#1C5E45" stroke="#A4CE95" stroke-width="3"/>
+ <path d="M218 16L258 31L270 61L243 75L216 62L216 34Z" fill="url(#darkgreen)" stroke="#B9DE9D" stroke-width="4"/>
+ <path d="M244 29L260 35L265 49L242 42Z" fill="#B5E4BE" stroke="#E5F5D4" stroke-width="2"/>
+ <path d="M213 64L244 77L268 66" stroke="#C6E49D" stroke-width="4"/>
+ <ellipse cx="67" cy="103" rx="13" ry="15" fill="#0A221D" stroke="#AACBA4" stroke-width="5"/>
+ <ellipse cx="120" cy="125" rx="13" ry="15" fill="#0A221D" stroke="#AACBA4" stroke-width="5"/>
+ <ellipse cx="232" cy="78" rx="13" ry="15" fill="#0A221D" stroke="#AACBA4" stroke-width="5"/>
+</g>
+<!-- Industrial pinpoint / annotation -->
+<g>
+ <path d="M721 171V111M721 111H795" stroke="#BCE27C" stroke-opacity=".85" stroke-width="2"/>
+ <circle cx="721" cy="171" r="8" fill="#C5E76D"/>
+ <circle cx="721" cy="171" r="17" stroke="#C5E76D" stroke-opacity=".6"/>
+ <rect x="773" y="86" width="132" height="32" rx="4" fill="#133F32" stroke="#7EAC79" stroke-opacity=".55"/>
+ <text x="790" y="107" fill="#C6E29A" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">FUEL TERMINAL</text>
+</g>
+<g opacity=".8"><path d="M135 340V291H210" stroke="#8BB98D" stroke-width="2"/><circle cx="135" cy="340" r="5" fill="#C5E76D"/><text x="92" y="282" fill="#B9D2AE" font-family="Arial,sans-serif" font-size="11" letter-spacing="1.5">STORAGE</text></g>
+<circle cx="812" cy="411" r="4" fill="#CBE98C"/><path d="M812 411L848 387H907" stroke="#A6D18A" stroke-width="2"/><text x="844" y="379" fill="#B9D2AE" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">LOGISTICS</text>
+</svg>
