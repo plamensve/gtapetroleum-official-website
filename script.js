@@ -36,6 +36,27 @@
     });
   }
 
+  // Keep the individual disclosures usable even if scripting is disabled.
+  const directory = document.getElementById("service-directory");
+  const servicesToggle = document.querySelector(".services-toggle");
+  if (directory && servicesToggle) {
+    const disclosures = Array.from(directory.querySelectorAll("details"));
+    const expanded = () => disclosures.every(item => item.open);
+    const syncToggle = () => servicesToggle.toggleAttribute("data-all-open", expanded());
+    const compact = window.matchMedia("(max-width: 1000px)").matches;
+    disclosures.forEach(item => {
+      if (compact) item.open = false;
+      item.addEventListener("toggle", syncToggle);
+    });
+    servicesToggle.addEventListener("click", () => {
+      const open = !expanded();
+      disclosures.forEach(item => { item.open = open; });
+      syncToggle();
+    });
+    syncToggle();
+    servicesToggle.hidden = false;
+  }
+
   function updateHeader() {
     if (header) header.classList.toggle("is-scrolled", window.scrollY > 24);
   }

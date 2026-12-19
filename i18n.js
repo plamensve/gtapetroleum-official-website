@@ -2,6 +2,8 @@
 (() => {
   "use strict";
   const dictionary = {
+  "Разгъни всички": ["Expand all", "Развернуть все", "Extinde tot"],
+  "Свий всички": ["Collapse all", "Свернуть все", "Restrânge tot"],
   "Резервоари за съхранение на нефтопродукти в петролната база GTA Petroleum": [
     "Petroleum product storage tanks at the GTA Petroleum oil terminal",
     "Резервуары для хранения нефтепродуктов на нефтебазе GTA Petroleum",

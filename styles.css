@@ -521,15 +521,80 @@ html:not([lang="bg"]) .expertise-strip-inner{flex-wrap:wrap;justify-content:cent
 .service-photo-transport img{object-position:50% 66%}
 .service-photo-caption{position:absolute;bottom:10px;right:10px;padding:5px 8px;border-radius:4px;background:#103d39e0;color:#fff;font-size:10px;line-height:1.3}
 
-/* Detailed service offering — eight individually drawn vector icons. */
+/* Each pair uses a quarter of the same illustrated horizon. */
 .service-details{margin-top:76px}
-.service-details>h3{margin:0 0 32px;font-size:clamp(1.9rem,3vw,2.7rem);font-weight:800;color:#103d39;letter-spacing:-.04em}
-.service-details-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d7e8e3;border:1px solid #d7e8e3;border-radius:12px;overflow:hidden}
-.service-detail{display:flex;flex-direction:column;align-items:flex-start;min-width:0;background:#fff;padding:27px 24px 29px}
-.service-detail-icon{display:grid;place-items:center;width:68px;height:68px;background:#e8f4f0;border-radius:12px;color:#016C68;margin-bottom:20px;flex-shrink:0}
-.service-detail-icon svg{display:block;width:45px;height:45px}
-.service-detail h4{font-family:Manrope,Arial,sans-serif;font-size:clamp(1.03rem,1.4vw,1.2rem);font-weight:800;line-height:1.32;letter-spacing:-.025em;color:#103d39;margin:0 0 12px;overflow-wrap:break-word}
-.service-detail p{font-size:14px;line-height:1.75;color:#526c66;margin:0;overflow-wrap:break-word}
-@media(min-width:1001px){.service-detail h4{min-height:2.64em}}
-@media(max-width:1000px){.service-details-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-details{margin-top:56px}}
-@media(max-width:540px){.service-details-grid{grid-template-columns:1fr}.service-details{margin-top:44px}.service-details>h3{margin-bottom:22px}.service-detail{padding:24px}.service-detail-icon{margin-bottom:16px}}
+.service-details-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.service-details-head h3{margin:0;font-size:clamp(2rem,3.3vw,2.85rem);letter-spacing:-.045em}
+.services-toggle:not([hidden]){
+  display:inline-flex;align-items:center;gap:10px;justify-content:center;min-height:44px;
+  padding:10px 16px;border:1px solid #a2cec3;border-radius:6px;cursor:pointer;background:transparent;
+  font:700 14px/1.35 Manrope,Arial,sans-serif;color:var(--forest);transition:background .2s,border-color .2s
+}
+.services-toggle:hover{background:#fff;border-color:var(--forest)}
+.services-toggle .collapse-label,.services-toggle[data-all-open] .expand-label{display:none}
+.services-toggle[data-all-open] .collapse-label{display:inline}
+.services-toggle[data-all-open] svg{transform:rotate(180deg)}
+.service-directory{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#fff;
+  border-radius:14px;box-shadow:0 12px 34px rgba(13,79,72,.06),0 0 0 1px #d2e7e1;overflow:hidden
+}
+.service-pair{min-width:0;background:linear-gradient(to right,#dcece7 1px,transparent 1px)}
+.service-pair:first-child{background:none}
+.service-scene{
+  aspect-ratio:360/248;background:#d5efeb url("./assets/services-panorama.svg") no-repeat;
+  background-size:400% 100%
+}
+.service-pair:nth-child(2) .service-scene{background-position:33.333333% center}
+.service-pair:nth-child(3) .service-scene{background-position:66.666667% center}
+.service-pair:nth-child(4) .service-scene{background-position:100% center}
+.service-detail{margin:0 clamp(16px,1.52vw,24px)}
+.service-detail+.service-detail{border-top:1px solid #dcece7}
+.service-detail summary{
+  display:grid;grid-template-columns:34px minmax(0,1fr) 18px;gap:12px;align-items:center;
+  list-style:none;min-height:88px;padding:20px 0;cursor:pointer;
+  font:800 clamp(1rem,1.25vw,1.13rem)/1.32 Manrope,Arial,sans-serif;
+  letter-spacing:-.025em;overflow-wrap:anywhere;transition:color .18s
+}
+.service-detail summary::-webkit-details-marker{display:none}
+.service-detail summary svg{display:block;width:100%;height:auto;color:var(--forest)}
+.service-detail summary::after{
+  content:"";width:16px;height:16px;justify-self:end;
+  background:linear-gradient(var(--forest),var(--forest)) center/14px 2px no-repeat,
+             linear-gradient(var(--forest),var(--forest)) center/2px 14px no-repeat;
+  transition:transform .18s
+}
+.service-detail[open] summary::after{background-size:14px 2px,2px 0}
+.service-detail summary:hover,.service-detail[open] summary{color:var(--forest)}
+.service-detail summary:hover::after{transform:scale(1.13)}
+.service-detail summary:focus-visible,.services-toggle:focus-visible{outline:2px solid var(--forest);outline-offset:3px;border-radius:4px}
+.service-detail p{font-size:14px;line-height:1.75;color:#47675f;margin:0;padding:0 0 26px;overflow-wrap:anywhere}
+/* Align the two rows when all descriptions are open, while allowing each
+   column to collapse independently during individual browsing. */
+@supports (grid-template-rows:subgrid){
+  @media(min-width:601px){
+    .service-directory:not(:has(details:not([open]))) .service-pair{
+      display:grid;grid-row:span 3;grid-template-rows:subgrid
+    }
+  }
+}
+@media(min-width:1001px) and (max-width:1180px){
+  .service-detail summary{grid-template-columns:28px minmax(0,1fr) 14px;gap:8px;font-size:15px}
+}
+@media(max-width:1000px){
+  .service-details{margin-top:56px}
+  .service-directory{grid-template-columns:repeat(2,minmax(0,1fr));background:transparent;overflow:visible;box-shadow:none;border-radius:0;row-gap:22px}
+  .service-pair{background-color:#fff;overflow:hidden}
+  .service-pair:nth-child(odd){background:#fff;border-radius:12px 0 0 12px}
+  .service-pair:nth-child(even){border-radius:0 12px 12px 0}
+  .service-detail{margin:0 20px}
+  .service-detail summary{min-height:78px;font-size:17px}
+}
+@media(max-width:600px){
+  .service-details{margin-top:44px}
+  .service-details-head{margin-bottom:20px;gap:10px}
+  .service-details-head h3{font-size:1.85rem}
+  .services-toggle:not([hidden]){font-size:13px;padding:9px 10px;gap:6px}
+  .service-directory{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .service-pair:nth-child(n){border-radius:12px;background:#fff;box-shadow:0 0 0 1px #d7eae4}
+  .service-detail summary{min-height:74px;padding:16px 0}
+}
