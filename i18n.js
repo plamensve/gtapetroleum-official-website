@@ -83,11 +83,6 @@
     "Оптовые цены",
     "Prețuri en-gros"
   ],
-  "Цени на едро ↗": [
-    "Wholesale prices ↗",
-    "Оптовые цены ↗",
-    "Prețuri en-gros ↗"
-  ],
   "ЕНЕРГИЯ ЗА ВАШИЯ БИЗНЕС": [
     "ENERGY FOR YOUR BUSINESS",
     "ЭНЕРГИЯ ДЛЯ ВАШЕГО БИЗНЕСА",
@@ -618,11 +613,6 @@
     "Информация",
     "Informații"
   ],
-  "Лицензи и документи ↗": [
-    "Licences and documents ↗",
-    "Лицензии и документы ↗",
-    "Licențe și documente ↗"
-  ],
   "София · Бяла, България": [
     "Sofia · Byala, Bulgaria",
     "София · Бяла, Болгария",
@@ -1063,10 +1053,10 @@
     "Скачать документ",
     "Descarcă documentul"
   ],
-  "Преглед в оригинален размер ↗": [
-    "View original size ↗",
-    "Просмотр в оригинальном размере ↗",
-    "Vezi la dimensiunea originală ↗"
+  "Преглед в оригинален размер": [
+    "View original size",
+    "Просмотр в оригинальном размере",
+    "Vezi la dimensiunea originală"
   ],
   "Удостоверение № 0000475": [
     "Certificate No. 0000475",

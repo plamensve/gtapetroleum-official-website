@@ -77,3 +77,27 @@
   .wholesale-card-head{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   .wholesale-table tr{break-inside:avoid}
 }
+
+
+/* Keep every price and unit visible on phones, without horizontal scrolling. */
+.mobile-price-label{display:none}
+@media screen and (max-width:1100px){
+  .price-scroll-hint{display:none}
+  .price-table-scroll{overflow:visible}
+  .wholesale-table{display:block;position:relative;min-width:0;width:100%;font-size:13px}
+  .wholesale-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .wholesale-table tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#d6e7e2}
+  .wholesale-table tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:16px;gap:10px;background:white;align-content:start}
+  .wholesale-table tbody th,.wholesale-table tbody td,.wholesale-table tbody tr:nth-child(even)>*{position:static;min-width:0;max-width:none;width:auto;padding:8px 0;border:0;box-shadow:none;background:transparent;text-align:left;white-space:normal}
+  .wholesale-table tbody th{grid-column:1/-1;font-size:15px;line-height:1.45;border-bottom:1px solid #e4efec;padding-bottom:12px;overflow-wrap:anywhere}
+  .wholesale-table tbody td{font-weight:700;font-size:14px;overflow-wrap:anywhere}
+  .wholesale-table tbody td.price-unit{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;font-size:12px;padding:0 0 4px;gap:8px}
+  .mobile-price-label{display:block;color:#56746e;font-size:11px;line-height:1.4;font-weight:600;margin-bottom:4px}
+  .price-unit .mobile-price-label{margin:0}
+  .wholesale-table tbody td.price-total,.wholesale-table tbody tr:nth-child(even) td.price-total{grid-column:1/-1;background:#eef8f5;border:0;border-radius:8px;padding:12px;font-size:19px;text-align:left}
+  .wholesale-table tbody td.price-total .mobile-price-label{color:#005d58}
+}
+@media screen and (max-width:680px){
+  .wholesale-table tbody{grid-template-columns:minmax(0,1fr)}
+  .price-contact .btn{justify-content:center}
+}

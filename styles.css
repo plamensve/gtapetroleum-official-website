@@ -629,3 +629,35 @@ html:not([lang="bg"]) .expertise-strip-inner{flex-wrap:wrap;justify-content:cent
   .service-detail summary{padding-block:14px}
   .service-detail p{padding-bottom:17px}
 }
+
+
+/* Quieter links and mobile-safe typography; controls retain their functional icons. */
+.service-icon svg{width:19px;height:19px}
+.service-arrow span:last-child{font-size:inherit}
+.service-arrow,.company-link,.contact-map{justify-content:flex-start;gap:10px}
+.service-arrow:hover,.company-link:hover,.text-link:hover{text-decoration:underline;text-underline-offset:4px}
+.contact-map svg{width:18px;height:18px;flex:none;margin-left:auto}
+.btn{white-space:normal;text-align:center;max-width:100%}
+.mobile-nav{max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:900px){
+  .hero-grid,.about-layout,.services-grid,.companies-grid,.contact-grid{min-width:0}
+  .fact{min-width:0}
+}
+@media(max-width:680px){
+  .hero-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .hero-actions .btn,.price-contact .btn{width:100%;justify-content:center}
+  .section{padding-block:52px}
+  .service-card,.company-details,.contact-card{padding:22px}
+  .service-art{margin-inline:-22px}
+  .service-arrow,.company-link,.contact-map{min-height:44px;padding-top:12px}
+  .service-icon{width:30px;height:30px}
+  .contact-card{min-height:0}
+  .contact-links{gap:10px;overflow-wrap:anywhere;flex-direction:column}
+  .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-column{min-width:0;overflow-wrap:anywhere}
+  .prices-panel-action .btn{width:100%}
+  .fact>strong,.fact-location div strong{white-space:normal}
+  .fact-location div{min-width:0}
+  .fact>span{overflow-wrap:anywhere}
+  .expertise-strip span:not(.strip-star){white-space:normal;text-align:center}
+}

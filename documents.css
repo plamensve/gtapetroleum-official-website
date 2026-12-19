@@ -96,3 +96,13 @@
 .license-tabs{flex-wrap:wrap;overflow:visible;gap:6px;align-items:stretch}
 .license-tab{flex:0 1 auto;padding:12px 12px;font-size:13px;white-space:normal;text-align:center}
 @media(max-width:680px){.license-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.license-tab{padding:10px 8px;white-space:normal;font-size:12px}}
+
+
+@media(max-width:680px){
+  .document-actions .btn,.brochure-actions .btn,.procurement-document .btn{justify-content:center;min-height:44px}
+  .document-tab,.license-tab,.document-meta dd,.procurement-meta dd{min-width:0;overflow-wrap:anywhere}
+  .document-meta>div{gap:10px}
+  .document-meta dt,.document-meta dd{min-width:0}
+  .document-panel{grid-template-columns:minmax(0,1fr)}
+  .documents-breadcrumb,.price-breadcrumb{flex-wrap:wrap}
+}
