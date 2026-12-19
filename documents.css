@@ -66,3 +66,28 @@
 .brochure-panel .document-preview img{width:min(100%,724px);max-width:724px}
 @media(max-width:900px){.brochure-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){.brochure-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.brochure-toolbar{display:grid;gap:14px}.brochure-actions{display:grid}.brochure-actions .btn{justify-content:space-between}}
+
+/* Public procurement notice as semantic text, not a screenshot. */
+.procurement-card{padding:0}
+.procurement-funding{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px 30px;background:#fff;border-bottom:1px solid #d6e7e2;align-items:center}
+.funding-eu{display:flex;align-items:center;gap:13px;color:#16438a;font-size:16px;line-height:1.45}
+.funding-flag{font-size:38px;line-height:1;flex:none}
+.funding-program{border-left:1px solid #d6e7e2;padding-left:24px;display:grid;gap:4px;color:#103d39;line-height:1.45}
+.funding-program>span{font-size:12px;color:#607b75}
+.funding-program strong{font-size:16px}
+.procurement-content{padding:28px 30px}
+.procurement-content>h3{font-size:20px;margin:0 0 12px;color:#103d39}
+.procurement-subject{font-size:17px;font-weight:600;line-height:1.75;color:#254a45;max-width:900px;margin:0 0 27px}
+.procurement-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 27px}
+.procurement-meta>div{background:#f5f9f8;padding:15px 16px;border:1px solid #e1ece9;border-radius:8px}
+.procurement-meta dt{font-size:12px;color:#607b75}
+.procurement-meta dd{font-size:13px;font-weight:700;color:#254a45;margin:4px 0 0}
+.procurement-document{display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid #d6e7e2;border-radius:10px;padding:18px 20px;background:#f8fbfa}
+.procurement-document h3{margin:0 0 6px;font-size:17px;color:#103d39;letter-spacing:-.02em}
+.procurement-document>div>span{font-size:12px;color:#607b75}
+.procurement-source{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;font-weight:700;color:#016c68;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:680px){
+  .procurement-funding{grid-template-columns:1fr;gap:17px;padding:20px}.funding-program{border-left:0;border-top:1px solid #d6e7e2;padding:16px 0 0}
+  .procurement-content{padding:20px}.procurement-subject{font-size:15px}.procurement-meta{grid-template-columns:1fr}
+  .procurement-document{display:grid;padding:15px}.procurement-document .btn{width:100%;justify-content:space-between}
+}
