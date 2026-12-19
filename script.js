@@ -13,7 +13,7 @@
     menu.hidden = !open;
     button.classList.toggle("is-open", open);
     button.setAttribute("aria-expanded", String(open));
-    button.setAttribute("aria-label", open ? "Затвори менюто" : "Отвори менюто");
+    button.setAttribute("aria-label", window.GTAI18N ? window.GTAI18N.t(open ? "Затвори менюто" : "Отвори менюто") : (open ? "Затвори менюто" : "Отвори менюто"));
     document.body.classList.toggle("menu-is-open", open);
   }
 
@@ -32,7 +32,7 @@
       if (!menu.hidden && !header.contains(event.target)) setMenuOpen(false);
     });
     window.addEventListener("resize", () => {
-      if (window.innerWidth > 900 && !menu.hidden) setMenuOpen(false);
+      if (window.innerWidth > 1200 && !menu.hidden) setMenuOpen(false);
     });
   }
 

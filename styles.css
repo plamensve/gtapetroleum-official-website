@@ -463,3 +463,37 @@ body{background:var(--paper)}
 /* Keep the two-line hero headline intact on desktop and mobile. */
 .hero h1{font-size:clamp(2.1rem,4.35vw,4.25rem);white-space:nowrap}
 @media(max-width:900px){.hero h1{font-size:clamp(1.65rem,7.6vw,4.25rem)}}
+
+/* Language selector and multilingual layout */
+.header-inner{gap:clamp(12px,1.8vw,25px)}
+.brand img{width:clamp(160px,17vw,224px)}
+.desktop-nav{gap:clamp(12px,1.3vw,22px)}
+.header-actions{gap:8px;flex-shrink:0}
+.header-price-link{padding:12px 10px;gap:8px}
+.language-switch{position:relative;flex-shrink:0}
+.language-switch select{display:block;width:120px;height:44px;padding:0 24px 0 9px;border:1px solid #a9cec8;border-radius:4px;background:#fff;color:#016C68;font:700 12px/1.2 Manrope,Arial,sans-serif;cursor:pointer}
+.language-switch select:focus-visible{outline:2px solid #016C68;outline-offset:3px}
+html:not([lang="bg"]) .hero h1{font-size:clamp(1.9rem,3.8vw,4rem)}
+html:not([lang="bg"]) .expertise-strip-inner{flex-wrap:wrap;justify-content:center;padding-block:12px}
+@media(max-width:1200px){
+  .header-inner{min-height:80px}
+  .desktop-nav{display:none}
+  .menu-toggle{display:flex;flex-shrink:0}
+  .mobile-nav{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;padding:16px 20px 26px;background:#fff;border-top:1px solid #d4e9e4;box-shadow:0 20px 35px rgba(0,73,69,.15)}
+  .mobile-nav a{display:block;padding:13px 5px;color:#134744;border-bottom:1px solid #e4efed;font-size:14px;font-weight:700}
+  .mobile-nav a:last-child{color:#016C68}
+}
+@media(max-width:900px){html:not([lang="bg"]) .hero h1{font-size:clamp(1.65rem,7vw,4rem)}}
+@media(max-width:680px){
+  .header-inner{min-height:74px}
+  .brand img{width:clamp(142px,43vw,188px)}
+  .language-switch select{width:112px;font-size:11px}
+}
+@media(max-width:380px){
+  .header-inner{gap:8px}
+  .header-actions{gap:6px}
+  .brand img{width:132px}
+  .language-switch select{width:100px;padding-left:4px;padding-right:4px}
+  .menu-toggle{width:40px}
+  html:not([lang="bg"]) .hero h1{font-size:clamp(1.45rem,6.8vw,1.9rem)}
+}
