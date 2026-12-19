@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=2.5">
-  <script src="./i18n.js?v=1.6" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2.6">
+  <script src="./i18n.js?v=1.7" defer></script>
   <script src="./script.js?v=2.2" defer></script>
   <title>GTA Petroleum | Устойчиви решения за бизнеса</title>
 </head>
@@ -316,11 +316,21 @@
           </div>
           <a class="btn btn-lime" href="./лицензи-и-документи/">Лицензи и документи <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="base-graphic">
-          <div class="base-graphic-grid" aria-hidden="true"></div>
-          <img src="./assets/terminal.svg" alt="Илюстрация на индустриална инфраструктура за съхранение и транспортиране на горива" width="970" height="740" loading="lazy">
-          <div class="base-map-chip"><span class="map-pin" aria-hidden="true">⌖</span><div><strong>Бяла, област Русе</strong><small>Петролна база GTA Petroleum</small></div></div>
-        </div>
+        <figure class="base-graphic">
+          <div class="base-aerial">
+            <img src="./assets/byala-terminal.webp" alt="Въздушен изглед на петролната база в Бяла с ориентировъчно очертани граници" width="1672" height="941" loading="lazy" decoding="async">
+            <svg viewBox="0 0 1672 941" fill="none" aria-hidden="true" focusable="false">
+              <path d="M0 0H1672V941H0Z M220 676 L433 357 L447 316 L982 320 L1016 693 Z" fill="#033c39" fill-opacity=".36" fill-rule="evenodd"/>
+              <path class="base-perimeter" d="M220 676 L433 357 L447 316 L982 320 L1016 693 Z" stroke="#cdfff2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <figcaption class="base-map-chip">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M20 10c0 5.2-8 12-8 12S4 15.2 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+            </svg>
+            <div><strong>Бяла, област Русе</strong><small>Петролна база GTA Petroleum</small></div>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
