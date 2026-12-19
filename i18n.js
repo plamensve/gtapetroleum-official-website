@@ -1692,7 +1692,94 @@
   window.GTAI18N = {t, get language() { return current; }};
   apply(current);
   if (select) {
+    // Keep the native control as a fallback; enhance it with a flag/code chooser.
     select.disabled = false;
-    select.addEventListener("change", () => apply(select.value, true));
+    const wrapper = select.parentElement;
+    const names = {bg:"Български", en:"English", ru:"Русский", ro:"Română"};
+    const trigger = document.createElement("button");
+    trigger.type = "button";
+    trigger.className = "language-trigger";
+    trigger.setAttribute("aria-expanded", "false");
+    trigger.setAttribute("aria-controls", "language-options");
+    const options = document.createElement("div");
+    options.className = "language-options";
+    options.id = "language-options";
+    options.hidden = true;
+
+    function displayLanguage(button, language) {
+      const code = document.createElement("span");
+      code.textContent = language.toUpperCase();
+      const flag = document.createElement("span");
+      flag.className = "language-flag flag-" + language;
+      flag.setAttribute("aria-hidden", "true");
+      button.replaceChildren(code, flag);
+    }
+    const choices = languages.map(language => {
+      const choice = document.createElement("button");
+      choice.type = "button";
+      choice.className = "language-option";
+      choice.setAttribute("aria-label", names[language]);
+      choice.lang = language;
+      displayLanguage(choice, language);
+      choice.addEventListener("click", () => {
+        select.value = language;
+        select.dispatchEvent(new Event("change"));
+        close(true);
+      });
+      options.append(choice);
+      return choice;
+    });
+
+    function render() {
+      displayLanguage(trigger, current);
+      trigger.setAttribute("aria-label", t("Език на сайта") + ": " + names[current]);
+      options.setAttribute("aria-label", t("Език на сайта"));
+      choices.forEach((choice, index) => {
+        choice.setAttribute("aria-pressed", String(languages[index] === current));
+      });
+    }
+    function close(focus = false) {
+      options.hidden = true;
+      trigger.setAttribute("aria-expanded", "false");
+      if (focus) trigger.focus();
+    }
+    function open(focus = false) {
+      options.hidden = false;
+      trigger.setAttribute("aria-expanded", "true");
+      if (focus) choices[languages.indexOf(current)].focus();
+    }
+    trigger.addEventListener("click", () => options.hidden ? open() : close());
+    trigger.addEventListener("keydown", event => {
+      if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        open(true);
+      } else if (event.key === "Escape") close();
+    });
+    options.addEventListener("keydown", event => {
+      const index = choices.indexOf(document.activeElement);
+      if (event.key === "Escape") {
+        event.preventDefault();
+        close(true);
+      } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+        event.preventDefault();
+        choices[(index + (event.key === "ArrowDown" ? 1 : -1) + choices.length) % choices.length].focus();
+      } else if (event.key === "Home" || event.key === "End") {
+        event.preventDefault();
+        choices[event.key === "Home" ? 0 : choices.length - 1].focus();
+      }
+    });
+    document.addEventListener("click", event => {
+      if (!wrapper.contains(event.target)) close();
+    });
+    wrapper.addEventListener("focusout", event => {
+      if (!wrapper.contains(event.relatedTarget)) close();
+    });
+    select.addEventListener("change", () => {
+      apply(select.value, true);
+      render();
+    });
+    wrapper.append(trigger, options);
+    render();
+    select.hidden = true;
   }
 })();
