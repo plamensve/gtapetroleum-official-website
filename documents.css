@@ -91,3 +91,8 @@
   .procurement-content{padding:20px}.procurement-subject{font-size:15px}.procurement-meta{grid-template-columns:1fr}
   .procurement-document{display:grid;padding:15px}.procurement-document .btn{width:100%;justify-content:space-between}
 }
+
+/* Keep all license groups visible as the document collection grows. */
+.license-tabs{flex-wrap:wrap;overflow:visible;gap:6px;align-items:stretch}
+.license-tab{flex:0 1 auto;padding:12px 12px;font-size:13px;white-space:normal;text-align:center}
+@media(max-width:680px){.license-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.license-tab{padding:10px 8px;white-space:normal;font-size:12px}}
