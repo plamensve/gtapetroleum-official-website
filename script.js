@@ -43,7 +43,7 @@
   updateHeader();
 
   const navLinks = document.querySelectorAll('.desktop-nav a[href^="#"]');
-  const sections = document.querySelectorAll("#about, #services, #base, #contacts");
+  const sections = document.querySelectorAll("#about, #companies, #services, #base, #contacts");
   if ("IntersectionObserver" in window && navLinks.length) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
