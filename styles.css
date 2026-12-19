@@ -312,3 +312,92 @@ a:focus-visible,button:focus-visible{outline:3px solid #7fbd18;outline-offset:4p
   html{scroll-behavior:auto}
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+/* Brand refresh V1.1 — official GTA Petroleum logo green (#016C68).
+   White header/footer ensure original teal logo stays readable. */
+:root{--ink:#103d39;--forest:#016C68;--forest-2:#07847e;--forest-3:#00534f;--lime:#d8f4ec;--lime-2:#016C68;--paper:#f8fbfa;--cream:#eaf5f2;--muted:#617d78;--border:#d8e9e4;--shadow:0 24px 70px rgba(1,108,104,.14)}
+body{background:var(--paper)}
+.topline{background:#016C68;color:#e3f6f2}
+.topline-contact a:hover{color:#fff;text-decoration:underline}
+.status-pulse{background:#d8f4ec}
+.site-header,.site-header.is-scrolled{background:#fff;color:#064945;border-bottom:1px solid #d5eae5}
+.site-header.is-scrolled{box-shadow:0 10px 24px rgba(0,83,79,.09)}
+.header-inner{min-height:90px}
+.brand img{width:242px;height:auto;max-width:100%}
+.desktop-nav a{color:#285c58}
+.desktop-nav a:hover,.desktop-nav a.is-active{color:#016C68}
+.desktop-nav a:after{background:#016C68}
+.header-price-link{color:#fff;background:#016C68;border-color:#016C68}
+.header-price-link:hover{background:#005e5a}
+.header-price-link span{color:#fff}
+.menu-toggle{border-color:#9fcac3;color:#016C68}
+.mobile-nav{background:#fff;border-top:1px solid #d4e9e4;box-shadow:0 20px 35px rgba(0,73,69,.15)}
+.mobile-nav a{color:#134744;border-bottom-color:#e4efed}
+.mobile-nav a:last-child{color:#016C68}
+.hero{background:linear-gradient(124deg,#016C68 4%,#04756f 68%,#087e78 100%)}
+.hero:before{opacity:.13}
+.hero-glow{background:radial-gradient(circle,rgba(230,255,247,.16),transparent 65%)}
+.hero-content>p,.hero-proof{color:#e0f3ef}
+.eyebrow-on-dark{color:#d4f1ea}
+.eyebrow-on-dark .eyebrow-line{background:#d4f1ea}
+.hero h1 em,.accent-period{color:#e4fff6}
+.btn-lime{background:#e1f7ef;color:#01615c}
+.btn-lime:hover{background:#fff}
+.btn-outline{border-color:#b4d7d0}
+.btn-outline:hover{background:#198f89;border-color:#e0f3eb}
+.proof-icon{color:#fff;border-color:#c1e9e1}
+.hero-visual-border{background:radial-gradient(ellipse at center,#1e9189 0%,transparent 70%)}
+.hero-visual:before{border-color:#ffffff30}
+.hero-visual-caption{background:#01615cdd;border-color:#ffffff55;color:#fff}
+.caption-dot{background:#e7fff7}
+.hero-visual-caption>span:last-child{color:#e7fff7}
+.fact>strong span{color:#e7fff7}
+.fact-location-mark{color:#e7fff7}
+.hero-bottom-line{background:linear-gradient(90deg,#016C68,#35b5ad,#b9eee1)}
+.expertise-strip{background:#e6f4f0;border-color:#d6ebe6}
+.expertise-strip span{color:#016C68}
+.expertise-strip .strip-star{color:#46a9a0}
+.text-green{color:#016C68}
+.about-section{background:#fff}
+.about-copy .text-link,.value-icon{color:#016C68}
+.value-card:hover{border-color:#79c1b6}
+.services-section{background:#edf6f3}
+.service-featured{background:#016C68;border-color:#016C68}
+.service-featured .service-icon{color:#e1f7ef;border-color:#a1dbd2}
+.service-featured .service-arrow{color:#e1f7ef;border-color:#a1dbd2}
+.service-no{color:#577e78}
+.service-icon,.service-arrow{color:#016C68}
+.service-capabilities span:not(.capabilities-label){color:#016C68}
+.base-section{background:linear-gradient(115deg,#016c68 0%,#087a74 100%)}
+.base-graphic{background:radial-gradient(ellipse at center,#15978e 0%,#087972 64%,transparent 91%)}
+.base-graphic-grid{background-image:linear-gradient(#c0e8e038 1px,transparent 1px),linear-gradient(90deg,#c0e8e038 1px,transparent 1px)}
+.base-content h2 span{color:#e1f7ef}
+.base-content>p{color:#def5f0}
+.base-benefits>div{color:#e4f7f3}
+.benefit-check{background:#1b948a;color:#fff}
+.base-map-chip{background:#01655fef;border-color:#a8e8d870}
+.map-pin{color:#e1f7ef}
+.prices-panel{background:linear-gradient(120deg,#d9f2ec,#b5e3d8 85%)}
+.prices-panel:before,.prices-panel:after{border-color:#3aa39855}
+.prices-panel .eyebrow{color:#14645c}
+.prices-panel h2 em{color:#016C68}
+.prices-panel p,.prices-panel-action small{color:#325d57}
+.prices-symbol{color:#016C68}
+.btn-dark{background:#016C68;color:#fff}
+.btn-dark:hover{background:#005854}
+.contact-card-dark{background:#016C68;border-color:#016C68}
+.contact-card-head,.contact-links a span,.contact-map{color:#016C68}
+.contact-card-dark .contact-card-head,.contact-card-dark .contact-links a span,.contact-card-dark .contact-map{color:#e1f7ef}
+.contact-card-dark .contact-card-number{border-color:#93d0c8}
+.contact-card-dark .contact-map{border-color:#85bfb7}
+.contact-card-dark address{color:#e1f5ef}
+.footer{background:#fff;color:#124b45;border-top:1px solid #d7e9e4}
+.footer-brand img{width:242px;height:auto}
+.footer-brand p{color:#547c76}
+.footer-column strong{color:#016C68}
+.footer-column a,.footer-column span{color:#4b7770}
+.footer-column a:hover,.footer-bottom a:hover{color:#016C68}
+.footer-bottom{border-top-color:#dceae6;color:#65817b}
+@media(max-width:1100px){.brand img{width:225px}}
+@media(max-width:900px){.header-inner{min-height:80px}.brand img{width:218px}}
+@media(max-width:680px){.header-inner{min-height:74px}.brand img{width:188px}.footer-brand img{width:220px}}
