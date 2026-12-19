@@ -52,3 +52,6 @@
   .document-actions{max-width:none}
   .document-preview{padding:10px}
 }
+
+.document-tabs-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:680px){.license-tabs{gap:4px}.license-tab{white-space:nowrap}}
