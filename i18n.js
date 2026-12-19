@@ -2,6 +2,7 @@
 (() => {
   "use strict";
   const dictionary = {
+  "Резервоари за съхранение на нефтопродукти в петролната база GTA Petroleum": ["Petroleum product storage tanks at the GTA Petroleum oil terminal", "Резервуары для хранения нефтепродуктов на нефтебазе GTA Petroleum", "Rezervoare pentru depozitarea produselor petroliere la baza petrolieră GTA Petroleum"],
   "Петролна база GTA Petroleum — търговия с горива": ["GTA Petroleum oil terminal — fuel trading","Нефтебаза GTA Petroleum — торговля топливом","Baza petrolieră GTA Petroleum — comerț cu combustibili"],
   "Илюстрация на резервоари за съхранение на нефтопродукти": ["Illustration of petroleum product storage tanks","Иллюстрация резервуаров для хранения нефтепродуктов","Ilustrație cu rezervoare pentru depozitarea produselor petroliere"],
   "Илюстративна снимка": ["Illustrative image","Иллюстративное изображение","Imagine ilustrativă"],
