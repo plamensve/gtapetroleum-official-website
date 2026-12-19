@@ -43,11 +43,7 @@
     const disclosures = Array.from(directory.querySelectorAll("details"));
     const expanded = () => disclosures.every(item => item.open);
     const syncToggle = () => servicesToggle.toggleAttribute("data-all-open", expanded());
-    const compact = window.matchMedia("(max-width: 1000px)").matches;
-    disclosures.forEach(item => {
-      if (compact) item.open = false;
-      item.addEventListener("toggle", syncToggle);
-    });
+    disclosures.forEach(item => item.addEventListener("toggle", syncToggle));
     servicesToggle.addEventListener("click", () => {
       const open = !expanded();
       disclosures.forEach(item => { item.open = open; });

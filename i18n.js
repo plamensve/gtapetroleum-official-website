@@ -2,6 +2,10 @@
 (() => {
   "use strict";
   const dictionary = {
+  "Търговия и лицензи": ["Trading and licences", "Торговля и лицензии", "Comerț și licențe"],
+  "Приемане и експедиция": ["Receiving and dispatch", "Приём и отгрузка", "Recepție și expediere"],
+  "Съхранение": ["Storage", "Хранение", "Depozitare"],
+  "Обработка на горива": ["Fuel processing", "Обработка топлива", "Prelucrarea combustibililor"],
   "Разгъни всички": ["Expand all", "Развернуть все", "Extinde tot"],
   "Свий всички": ["Collapse all", "Свернуть все", "Restrânge tot"],
   "Резервоари за съхранение на нефтопродукти в петролната база GTA Petroleum": [
