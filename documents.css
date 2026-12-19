@@ -1,0 +1,54 @@
+/* Licenses and documents — shared corporate branding, extensible tab layout. */
+.documents-main{padding:34px 0 84px;background:#f5f9f8}
+.documents-breadcrumb{display:flex;align-items:center;gap:12px;color:#577873;font-size:13px;font-weight:600;margin-bottom:32px}
+.documents-breadcrumb a{color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.documents-heading{margin-bottom:32px}
+.documents-heading h1{font-size:clamp(2rem,4.2vw,3.8rem);color:var(--ink);font-weight:800;line-height:1.13;letter-spacing:-.05em;margin:0 0 12px}
+.documents-heading h1 span{color:var(--forest)}
+.documents-heading p{font-size:16px;color:#597571;margin:0}
+.license-tabs{display:flex;gap:10px;overflow-x:auto;border-bottom:1px solid #cfe4df;margin-bottom:29px;scrollbar-width:thin}
+.license-tab{flex:none;padding:15px 21px;border:0;border-bottom:3px solid transparent;color:#52756e;background:transparent;font:800 14px Manrope,Arial,sans-serif;cursor:pointer}
+.license-tab[aria-selected="true"]{color:#016c68;border-bottom-color:#016c68;background:#e6f4f0;border-radius:8px 8px 0 0}
+.license-intro{margin:0 0 23px}
+.license-intro h2{color:#103d39;font-size:clamp(1.35rem,2.4vw,2.15rem);letter-spacing:-.035em;margin:0 0 10px;max-width:1000px}
+.license-intro p{max-width:850px;color:#597571;font-size:14px;line-height:1.7;margin:0}
+.license-card{background:#fff;border:1px solid #d6e7e2;border-radius:16px;box-shadow:0 12px 40px #016c680d;overflow:hidden}
+.document-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:12px;background:#e9f4f1;border-bottom:1px solid #d3e6e1}
+.document-tab{display:grid;gap:2px;justify-items:start;text-align:left;border:1px solid transparent;border-radius:9px;color:#355852;background:transparent;padding:13px 15px;font:800 13px/1.5 Manrope,Arial,sans-serif;cursor:pointer}
+.document-tab span{font-size:11px;font-weight:500;opacity:.8}
+.document-tab:hover{background:#dceee9}
+.document-tab[aria-selected="true"]{background:#016c68;color:#fff;border-color:#016c68}
+.document-panel{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1fr);gap:30px;padding:30px;align-items:start}
+.document-panel[hidden],.license-panel[hidden]{display:none}
+.document-details{min-width:0;padding:16px 7px 12px 0}
+.document-details h3{font-size:clamp(1.45rem,2.4vw,2rem);line-height:1.2;color:#103d39;margin:0 0 12px}
+.document-subtitle{color:#597571;font-size:14px;line-height:1.7;margin-bottom:26px}
+.document-meta{margin:0 0 28px;border-top:1px solid #e0ebe8}
+.document-meta>div{display:flex;align-items:baseline;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid #e0ebe8}
+.document-meta dt{font-size:12px;color:#607b75}
+.document-meta dd{margin:0;font-size:13px;font-weight:700;color:#254a45;text-align:right}
+.document-actions{display:grid;gap:10px;max-width:325px}
+.document-actions .btn{justify-content:space-between;width:100%}
+.document-download{color:#016c68;background:#fff;border:1px solid #a9cec6}
+.document-download:hover{background:#eff7f4}
+.document-preview{display:grid;justify-items:center;gap:14px;padding:22px;border-radius:10px;background:#f3f6f5;border:1px solid #e4edeb}
+.document-preview img{display:block;width:min(100%,520px);height:auto;box-shadow:0 6px 24px #143b3520;background:#fff}
+.document-preview span{color:#016c68;font-weight:700;font-size:12px}
+.document-preview:hover span{text-decoration:underline}
+.documents-page .footer a[aria-current="page"]{color:#016c68;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.document-panel{grid-template-columns:1fr;gap:20px;padding:24px}.document-details{padding:0}.document-preview{padding:16px}.document-preview img{max-width:560px}}
+@media(max-width:680px){
+  .documents-main{padding:23px 0 54px}
+  .documents-breadcrumb{margin-bottom:21px}
+  .documents-heading{margin-bottom:23px}
+  .documents-heading p,.license-intro p{font-size:14px}
+  .license-tabs{margin-bottom:23px}
+  .license-tab{font-size:13px;padding:12px 15px}
+  .document-tabs{grid-template-columns:repeat(2,minmax(0,1fr));padding:9px;gap:5px}
+  .document-tab{padding:10px 12px}
+  .document-panel{padding:18px;gap:20px}
+  .document-meta dt{font-size:11px}
+  .document-meta dd{font-size:12px}
+  .document-actions{max-width:none}
+  .document-preview{padding:10px}
+}
