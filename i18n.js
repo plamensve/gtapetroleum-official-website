@@ -2,11 +2,31 @@
 (() => {
   "use strict";
   const dictionary = {
-  "Резервоари за съхранение на нефтопродукти в петролната база GTA Petroleum": ["Petroleum product storage tanks at the GTA Petroleum oil terminal", "Резервуары для хранения нефтепродуктов на нефтебазе GTA Petroleum", "Rezervoare pentru depozitarea produselor petroliere la baza petrolieră GTA Petroleum"],
-  "Петролна база GTA Petroleum — търговия с горива": ["GTA Petroleum oil terminal — fuel trading","Нефтебаза GTA Petroleum — торговля топливом","Baza petrolieră GTA Petroleum — comerț cu combustibili"],
-  "Илюстрация на резервоари за съхранение на нефтопродукти": ["Illustration of petroleum product storage tanks","Иллюстрация резервуаров для хранения нефтепродуктов","Ilustrație cu rezervoare pentru depozitarea produselor petroliere"],
-  "Илюстративна снимка": ["Illustrative image","Иллюстративное изображение","Imagine ilustrativă"],
-  "Автоцистерна в петролната база GTA Petroleum": ["Road tanker at the GTA Petroleum oil terminal","Автоцистерна на нефтебазе GTA Petroleum","Autocisternă la baza petrolieră GTA Petroleum"],
+  "Резервоари за съхранение на нефтопродукти в петролната база GTA Petroleum": [
+    "Petroleum product storage tanks at the GTA Petroleum oil terminal",
+    "Резервуары для хранения нефтепродуктов на нефтебазе GTA Petroleum",
+    "Rezervoare pentru depozitarea produselor petroliere la baza petrolieră GTA Petroleum"
+  ],
+  "Петролна база GTA Petroleum — търговия с горива": [
+    "GTA Petroleum oil terminal — fuel trading",
+    "Нефтебаза GTA Petroleum — торговля топливом",
+    "Baza petrolieră GTA Petroleum — comerț cu combustibili"
+  ],
+  "Илюстрация на резервоари за съхранение на нефтопродукти": [
+    "Illustration of petroleum product storage tanks",
+    "Иллюстрация резервуаров для хранения нефтепродуктов",
+    "Ilustrație cu rezervoare pentru depozitarea produselor petroliere"
+  ],
+  "Илюстративна снимка": [
+    "Illustrative image",
+    "Иллюстративное изображение",
+    "Imagine ilustrativă"
+  ],
+  "Автоцистерна в петролната база GTA Petroleum": [
+    "Road tanker at the GTA Petroleum oil terminal",
+    "Автоцистерна на нефтебазе GTA Petroleum",
+    "Autocisternă la baza petrolieră GTA Petroleum"
+  ],
   "GTA Petroleum | Устойчиви решения за бизнеса": [
     "GTA Petroleum | Sustainable business solutions",
     "GTA Petroleum — Устойчивые решения для бизнеса",
@@ -1626,6 +1646,81 @@
     "Website language",
     "Язык сайта",
     "Limba site-ului"
+  ],
+  "Търговия на едро": [
+    "Wholesale trading",
+    "Оптовая торговля",
+    "Comerț en-gros"
+  ],
+  "Джи Ти Ей Петролиум търгува на едро с петролни продукти. Дружеството осъществява търговската си дейност на територията на България, Румъния, Сърбия, Косово и Гърция.": [
+    "GTA Petroleum trades in petroleum products wholesale. The company operates in Bulgaria, Romania, Serbia, Kosovo and Greece.",
+    "GTA Petroleum занимается оптовой торговлей нефтепродуктами на территории Болгарии, Румынии, Сербии, Косово и Греции.",
+    "GTA Petroleum comercializează produse petroliere en-gros. Compania își desfășoară activitatea comercială în Bulgaria, România, Serbia, Kosovo și Grecia."
+  ],
+  "Разтоварване на ЖП цистерни": [
+    "Rail tanker unloading",
+    "Разгрузка железнодорожных цистерн",
+    "Descărcarea cisternelor feroviare"
+  ],
+  "За улеснение на процесите разполагаме с ЖП разтоварище за приемане на нефтопродукти от ЖП цистерни. Базата приема и горива с автоцистерни.": [
+    "To facilitate operations, we have a rail unloading facility for receiving petroleum products from rail tankers. The terminal also receives fuels by road tanker.",
+    "Для упрощения операций у нас имеется железнодорожный пункт разгрузки нефтепродуктов из цистерн. Нефтебаза также принимает топливо из автоцистерн.",
+    "Pentru eficientizarea operațiunilor, dispunem de o instalație feroviară pentru recepția produselor petroliere din vagoane-cisternă. Baza recepționează carburanți și din autocisterne."
+  ],
+  "Натоварване на автоцистерни": [
+    "Road tanker loading",
+    "Налив в автоцистерны",
+    "Încărcarea autocisternelor"
+  ],
+  "Петролна база GTA Petroleum Бяла разполага с две товарни площадки за експедиция на нефтопродукти и биокомпонент на автоцистерни.": [
+    "The GTA Petroleum oil terminal in Byala has two loading bays for dispatching petroleum products and bio-components by road tanker.",
+    "Нефтебаза GTA Petroleum в Бяле располагает двумя площадками для налива нефтепродуктов и биокомпонентов в автоцистерны.",
+    "Baza petrolieră GTA Petroleum din Byala dispune de două platforme pentru încărcarea autocisternelor cu produse petroliere și biocomponente."
+  ],
+  "Съхранение до 30 дни": [
+    "Storage for up to 30 days",
+    "Хранение до 30 дней",
+    "Depozitare până la 30 de zile"
+  ],
+  "Предоставяме резервоарна вместимост за оперативни цели на заинтересовани лица, като услугата включва разтоварване, смесване и товарене.": [
+    "We provide tank capacity for operational purposes to interested parties. The service includes unloading, blending and loading.",
+    "Мы предоставляем резервуарные мощности заинтересованным лицам для оперативных целей. Услуга включает разгрузку, смешивание и налив.",
+    "Punem la dispoziția persoanelor interesate capacitate de depozitare în rezervoare pentru scopuri operaționale. Serviciul include descărcarea, amestecarea și încărcarea."
+  ],
+  "Съхранение по ЗЗНН": [
+    "Storage under the Oil Stocks Act",
+    "Хранение по закону о запасах нефти",
+    "Depozitare conform Legii privind stocurile de petrol"
+  ],
+  "Предоставяме резервоарна вместимост за съхранение на дизелово гориво по Закона за запасите от нефт и нефтопродукти (ЗЗНН) на задължени лица.": [
+    "We provide tank capacity to obligated parties for storing diesel fuel under the Bulgarian Oil and Petroleum Products Stocks Act.",
+    "Мы предоставляем обязанным лицам резервуарные мощности для хранения дизельного топлива в соответствии с болгарским законом о запасах нефти и нефтепродуктов.",
+    "Oferim persoanelor obligate capacitate de depozitare a motorinei în conformitate cu Legea bulgară privind stocurile de petrol și produse petroliere."
+  ],
+  "Лицензирани дейности": [
+    "Licensed activities",
+    "Лицензируемые виды деятельности",
+    "Activități licențiate"
+  ],
+  "Разполагаме с резервоари за съхранение на дизелово гориво от компании, вносители на петролни продукти и задължени по ЗЗНН и по ЗАДС.": [
+    "We have tanks for storing diesel fuel on behalf of companies importing petroleum products and subject to obligations under the Bulgarian Oil and Petroleum Products Stocks Act and the Excise Duties and Tax Warehouses Act.",
+    "Мы располагаем резервуарами для хранения дизельного топлива компаний, импортирующих нефтепродукты и имеющих обязательства по болгарским законам о запасах нефти и об акцизах и налоговых складах.",
+    "Dispunem de rezervoare pentru depozitarea motorinei companiilor importatoare de produse petroliere și supuse obligațiilor prevăzute de legislația bulgară privind stocurile de petrol, accizele și antrepozitele fiscale."
+  ],
+  "Блендиране с биокомпонент": [
+    "Blending with bio-components",
+    "Смешивание с биокомпонентом",
+    "Amestecare cu biocomponent"
+  ],
+  "Имаме автоматизирана система за смесване в поток при натоварване на автоцистерни на минерално дизелово гориво с биокомпонент (FAME).": [
+    "We have an automated in-line blending system for mixing mineral diesel fuel with a bio-component (FAME) during road tanker loading.",
+    "У нас имеется автоматизированная система поточного смешивания минерального дизельного топлива с биокомпонентом (FAME) при наливе в автоцистерны.",
+    "Dispunem de un sistem automatizat de amestecare în flux a motorinei minerale cu biocomponent (FAME) în timpul încărcării autocisternelor."
+  ],
+  "Предлагаме автоматизирана система за маркиране на минерално дизелово гориво със син евромаркер GOM BLUE BU 10 Y за бункероване на водни плавателни съдове.": [
+    "We offer an automated system for marking mineral diesel fuel with the blue Euro-marker GOM BLUE BU 10 Y for bunkering vessels.",
+    "Мы предлагаем автоматизированную систему маркировки минерального дизельного топлива синим евромаркером GOM BLUE BU 10 Y для бункеровки судов.",
+    "Oferim un sistem automatizat de marcare a motorinei minerale cu euromarcatorul albastru GOM BLUE BU 10 Y pentru buncherarea navelor."
   ]
 };
 

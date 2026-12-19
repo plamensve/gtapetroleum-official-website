@@ -520,3 +520,16 @@ html:not([lang="bg"]) .expertise-strip-inner{flex-wrap:wrap;justify-content:cent
 .service-photo-trade img{object-position:50% 40%}
 .service-photo-transport img{object-position:50% 66%}
 .service-photo-caption{position:absolute;bottom:10px;right:10px;padding:5px 8px;border-radius:4px;background:#103d39e0;color:#fff;font-size:10px;line-height:1.3}
+
+/* Detailed service offering — eight individually drawn vector icons. */
+.service-details{margin-top:76px}
+.service-details>h3{margin:0 0 32px;font-size:clamp(1.9rem,3vw,2.7rem);font-weight:800;color:#103d39;letter-spacing:-.04em}
+.service-details-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#d7e8e3;border:1px solid #d7e8e3;border-radius:12px;overflow:hidden}
+.service-detail{display:flex;flex-direction:column;align-items:flex-start;min-width:0;background:#fff;padding:27px 24px 29px}
+.service-detail-icon{display:grid;place-items:center;width:68px;height:68px;background:#e8f4f0;border-radius:12px;color:#016C68;margin-bottom:20px;flex-shrink:0}
+.service-detail-icon svg{display:block;width:45px;height:45px}
+.service-detail h4{font-family:Manrope,Arial,sans-serif;font-size:clamp(1.03rem,1.4vw,1.2rem);font-weight:800;line-height:1.32;letter-spacing:-.025em;color:#103d39;margin:0 0 12px;overflow-wrap:break-word}
+.service-detail p{font-size:14px;line-height:1.75;color:#526c66;margin:0;overflow-wrap:break-word}
+@media(min-width:1001px){.service-detail h4{min-height:2.64em}}
+@media(max-width:1000px){.service-details-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-details{margin-top:56px}}
+@media(max-width:540px){.service-details-grid{grid-template-columns:1fr}.service-details{margin-top:44px}.service-details>h3{margin-bottom:22px}.service-detail{padding:24px}.service-detail-icon{margin-bottom:16px}}
