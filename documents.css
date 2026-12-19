@@ -55,3 +55,14 @@
 
 .document-tabs-two{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:680px){.license-tabs{gap:4px}.license-tab{white-space:nowrap}}
+
+/* Multi-page emergency-planning brochure viewer. */
+.brochure-tabs{grid-template-columns:repeat(6,minmax(0,1fr))}
+.brochure-panel{display:grid;grid-template-columns:1fr;gap:21px}
+.brochure-toolbar{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brochure-toolbar h3{margin:0;color:#103d39;font-size:20px;letter-spacing:-.02em}
+.brochure-actions{display:flex;gap:10px;flex-wrap:wrap}
+.brochure-actions .btn{min-height:44px;font-size:12px;padding:10px 15px;gap:14px}
+.brochure-panel .document-preview img{width:min(100%,724px);max-width:724px}
+@media(max-width:900px){.brochure-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.brochure-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.brochure-toolbar{display:grid;gap:14px}.brochure-actions{display:grid}.brochure-actions .btn{justify-content:space-between}}
