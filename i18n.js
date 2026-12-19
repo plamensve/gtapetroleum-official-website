@@ -2,10 +2,10 @@
 (() => {
   "use strict";
   const dictionary = {
-  "Въздушен изглед на петролната база в Бяла с ориентировъчно очертани граници": [
-    "Aerial view of the Byala oil terminal with its approximate boundary outlined",
-    "Вид на нефтебазу в Бяле с высоты с обозначением примерных границ",
-    "Vedere aeriană a bazei petroliere din Byala cu limitele aproximative marcate"
+  "Въздушен изглед на петролната база на GTA Petroleum в Бяла": [
+    "Aerial view of the GTA Petroleum oil terminal in Byala",
+    "Вид с воздуха на нефтебазу GTA Petroleum в Бяле",
+    "Vedere aeriană a bazei petroliere GTA Petroleum din Byala"
   ],
   "Търговия и лицензи": ["Trading and licences", "Торговля и лицензии", "Comerț și licențe"],
   "Приемане и експедиция": ["Receiving and dispatch", "Приём и отгрузка", "Recepție și expediere"],

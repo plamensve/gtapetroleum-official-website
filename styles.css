@@ -162,19 +162,22 @@ a:focus-visible,button:focus-visible{outline:3px solid #7fbd18;outline-offset:4p
 .base-benefits{display:grid;gap:14px;margin-bottom:35px}
 .base-benefits>div{display:flex;gap:12px;align-items:center;font-size:13px;color:#e3efe4}
 .benefit-check{display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#2c6548;color:var(--lime);font-size:10px;flex-shrink:0}
-/* The photograph and its vector boundary scale as a single unit. */
+/* Keep the brand artwork in the coordinate system of the aerial photograph. */
 .base-graphic{
   position:absolute;inset:0 0 0 max(35%,50% - 225px);margin:0;
   overflow:hidden;container-type:size
 }
 .base-aerial{
-  position:absolute;top:50%;left:58%;transform:translate(-38%,-50%);
-  width:135%;width:clamp(100%,178cqh,138%);
-  mask-image:linear-gradient(90deg,transparent,#000 16%)
+  --fade:linear-gradient(to right,transparent,#00000008 4%,#00000026 9%,#00000066 16%,#000000b3 23%,#000000f0 30%,#000 35%);
+  position:absolute;top:50%;left:6%;transform:translateY(-50%);
+  width:135%;width:clamp(106%,178cqh,138%);
+  mask-image:var(--fade);isolation:isolate
 }
 .base-aerial img{width:100%;height:auto;display:block}
-.base-aerial svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.base-perimeter{stroke-width:2.5;filter:drop-shadow(0 1px 3px #003d38) drop-shadow(0 0 7px #00a489)}
+.base-logos{
+  position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
+  mix-blend-mode:multiply;opacity:.92
+}
 .base-map-chip{
   position:absolute;right:clamp(24px,3vw,58px);bottom:clamp(24px,3vw,50px);
   display:flex;align-items:center;gap:12px;padding:13px 18px;
@@ -187,8 +190,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #7fbd18;outline-offset:4p
 .base-map-chip small{color:#def5f0;font-size:12px}
 @container (aspect-ratio < 4/3){
   .base-aerial{
-    mask-image:linear-gradient(90deg,transparent,#000 16%),
-               linear-gradient(transparent,#000 16%,#000 86%,transparent);
+    mask-image:var(--fade),linear-gradient(transparent,#00000038 6%,#000000ba 13%,#000 21%,#000 79%,#000000ba 87%,#00000038 94%,transparent);
     mask-composite:intersect
   }
 }
@@ -196,12 +198,13 @@ a:focus-visible,button:focus-visible{outline:3px solid #7fbd18;outline-offset:4p
   .base-graphic{position:relative;inset:auto;width:100vw;margin:22px calc(50% - 50vw) 0;aspect-ratio:1.5}
   .base-aerial{
     width:144%;left:50%;transform:translate(-37%,-50%);
-    mask-image:linear-gradient(transparent,#000 27%)
+    mask-image:linear-gradient(transparent 9%,#00000014 13%,#00000080 20%,#000000e0 27%,#000 32%)
   }
   .base-map-chip{bottom:16px;right:20px;padding:9px 13px;gap:9px}
 }
 @media(max-width:600px){
   .base-graphic{aspect-ratio:1.23}
+  .base-aerial{mask-image:linear-gradient(transparent,#00000020 6%,#00000094 15%,#000000e6 23%,#000 30%)}
   .base-map-chip{right:14px;bottom:12px;padding:7px 11px}
   .base-map-chip strong{font-size:12px}
   .base-map-chip small{font-size:10px}
