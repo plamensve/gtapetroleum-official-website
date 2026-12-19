@@ -12,9 +12,9 @@
 .wholesale-base{min-width:0}
 .wholesale-base h2{font-size:clamp(1.3rem,2.1vw,1.8rem);line-height:1.25;letter-spacing:-.025em;margin:0 0 4px;color:#fff}
 .wholesale-base p{font-size:14px;color:#e3f7f1;margin:0}
-.wholesale-date{display:grid;grid-template-columns:1fr;justify-items:end;gap:4px;text-align:right;flex-shrink:0}
+.wholesale-date{display:grid;grid-template-columns:1fr;justify-items:start;gap:5px;text-align:left;flex-shrink:0}
 .sample-label{display:inline-flex;align-items:center;font-size:11px;font-weight:700;color:#fff;border:1px solid #a2dcd4;background:#005852;padding:5px 10px;border-radius:50px;margin-bottom:4px}
-.date-label{font-size:11px;color:#d9eeea}
+.date-label{font-size:16px;font-weight:700;color:#fff}
 .wholesale-date time{font:800 18px/1.35 Manrope,Arial,sans-serif;letter-spacing:.01em;color:white}
 .price-table-scroll{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-color:#80b9b1 #eaf3f0;scrollbar-width:thin}
 .price-table-scroll:focus-visible{outline:2px solid #016c68;outline-offset:-3px}
