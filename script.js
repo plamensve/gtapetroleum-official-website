@@ -6,7 +6,7 @@
   const menu = document.getElementById("mobile-nav");
   const year = document.getElementById("current-year");
 
-  if (year) year.textContent = String(new Date().getFullYear());
+  if (year) year.textContent = String(Math.max(2027, new Date().getFullYear()));
 
   function setMenuOpen(open) {
     if (!button || !menu) return;
