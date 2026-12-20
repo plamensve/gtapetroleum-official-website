@@ -16,9 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css?v=3.6">
-  <link rel="stylesheet" href="../prices.css?v=2.0">
+  <link rel="stylesheet" href="../prices.css?v=2.1">
   <script src="../i18n.js?v=1.9" defer></script>
   <script src="../script.js?v=2.3" defer></script>
+  <script src="../prices.js?v=1.0" defer></script>
   <title>Цени на едро | GTA Petroleum</title>
 </head>
 <body id="top" class="wholesale-page">
@@ -84,103 +85,27 @@
       <section class="wholesale-card" aria-labelledby="price-list-title">
         <div class="wholesale-card-head">
           <div class="wholesale-base">
+            <span class="sample-label price-test-label" id="price-test-label">ТЕСТОВИ ДАННИ — НЕ СА ОФИЦИАЛНИ ЦЕНИ</span>
             <h2 id="price-list-title">Ценова листа на ДЖИ ТИ ЕЙ ПЕТРОЛИУМ ООД</h2>
             <p>Цените са в евро (EUR) за посочената мерна единица.</p>
           </div>
           <div class="wholesale-date">
 
             <span class="date-label">В сила от</span>
-            <time datetime="2026-12-19">19.12.2026 г.</time>
+            <time id="price-valid-from">—</time>
           </div>
         </div>
-        <div class="price-table-scroll" role="region" aria-label="Ценова листа на горива на едро" tabindex="0">
+        <div class="price-load-state" id="price-load-state" role="status" aria-live="polite">
+          <span id="price-status">Зареждане на ценовата листа…</span>
+          <button type="button" class="btn btn-dark price-retry" id="price-retry" hidden>Опитайте отново</button>
+        </div>
+        <noscript><p class="price-load-state">За зареждане на актуалната ценова листа е необходим JavaScript.</p></noscript>
+        <div class="price-table-scroll" id="price-table-region" hidden role="region" aria-label="Ценова листа на горива на едро" tabindex="0">
           <table class="wholesale-table" role="table">
             <thead role="rowgroup">
-              <tr role="row"><th scope="col" role="columnheader">Продукт</th><th scope="col" role="columnheader">Мярка</th><th scope="col" role="columnheader">Цена</th><th scope="col" role="columnheader">Акциз</th><th scope="col" role="columnheader">Данъчна основа</th><th scope="col" role="columnheader">ДДС 20%</th><th scope="col" role="columnheader">Крайна цена с ДДС</th></tr>
+              <tr role="row"><th scope="col" role="columnheader">Продукт</th><th scope="col" role="columnheader" id="price-base-heading">Франко база</th><th scope="col" role="columnheader">Мярка</th><th scope="col" role="columnheader">Цена</th><th scope="col" role="columnheader">Акциз</th><th scope="col" role="columnheader">Данъчна основа</th><th scope="col" role="columnheader" id="price-vat-heading">ДДС</th><th scope="col" role="columnheader">Крайна цена с ДДС</th></tr>
             </thead>
-            <tbody role="rowgroup">
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Бензин А95Н с биоетанол мин. 9 %</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>772,20&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>363,02&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;135,22&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>227,04&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;362,26&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Бензин А100Н с 9 % биоетанол</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>953,74&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>363,02&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;316,76&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>263,35&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;580,11&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Дизелово гориво 10 ppm без биокомпонент E5<small>Гориво за ИПТ и трактори, Гориво за ПКЦ</small></th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>1&nbsp;001,25&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>330,29&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;331,55&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>266,31&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;597,86&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Дизелово гориво Б6 с мин. 6 % биодизел</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>1&nbsp;018,44&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>330,29&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;348,73&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>269,75&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;618,48&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Дизел/Газьол корабен – маркиран син</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>1&nbsp;033,99&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>330,29&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;364,28&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>272,86&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;637,14&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Тежко гориво за отопление</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/тон</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>1&nbsp;271,00&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>204,52&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;475,52&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>295,10&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;770,62&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Котелно гориво до 1 % сяра</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/тон</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>624,22&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>204,52&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>828,74&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>165,75&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>994,48&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Реактивно гориво JET A1</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/1000 л.</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>917,67&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>330,29&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>1&nbsp;247,96&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>249,59&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>1&nbsp;497,56&nbsp;€</td>
-                  </tr>
-                  <tr role="row">
-                    <th scope="row" role="rowheader">Пътен битум 50/70</th>
-                    <td role="cell" class="price-unit"><span class="mobile-price-label" aria-hidden="true">Мярка</span>€/тон</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Цена</span>579,71&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Акциз</span>0,00&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">Данъчна основа</span>579,71&nbsp;€</td>
-                    <td role="cell" class="price-number"><span class="mobile-price-label" aria-hidden="true">ДДС 20%</span>115,94&nbsp;€</td>
-                    <td role="cell" class="price-total"><span class="mobile-price-label" aria-hidden="true">Крайна цена с ДДС</span>695,65&nbsp;€</td>
-                  </tr>
-            </tbody>
+            <tbody role="rowgroup" id="price-rows"></tbody>
           </table>
         </div>
         <div class="wholesale-card-foot">
