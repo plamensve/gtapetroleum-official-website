@@ -14,10 +14,10 @@
   if (!rowsEl || !region || !dateEl || !stateEl || !statusEl || !retryEl || !testLabelEl) return;
 
   const copy = {
-    bg: {base:"Франко база",vat:"ДДС",test:"ТЕСТОВИ ДАННИ — НЕ СА ОФИЦИАЛНИ ЦЕНИ",loading:"Зареждане на ценовата листа…",empty:"Все още няма налична ценова листа.",error:"Ценовата листа временно не е достъпна. Моля, опитайте отново.",retry:"Опитайте отново"},
-    en: {base:"Loading base",vat:"VAT",test:"TEST DATA — NOT OFFICIAL PRICES",loading:"Loading the price list…",empty:"No price list is available yet.",error:"The price list is temporarily unavailable. Please try again.",retry:"Try again"},
-    ru: {base:"База отгрузки",vat:"НДС",test:"ТЕСТОВЫЕ ДАННЫЕ — НЕ ОФИЦИАЛЬНЫЕ ЦЕНЫ",loading:"Загрузка прайс-листа…",empty:"Прайс-лист пока отсутствует.",error:"Прайс-лист временно недоступен. Повторите попытку.",retry:"Повторить"},
-    ro: {base:"Bază de încărcare",vat:"TVA",test:"DATE DE TEST — NU SUNT PREȚURI OFICIALE",loading:"Se încarcă lista de prețuri…",empty:"Lista de prețuri nu este încă disponibilă.",error:"Lista de prețuri nu este disponibilă momentan. Încercați din nou.",retry:"Încercați din nou"}
+    bg: {vat:"ДДС",test:"ТЕСТОВИ ДАННИ — НЕ СА ОФИЦИАЛНИ ЦЕНИ",loading:"Зареждане на ценовата листа…",empty:"Все още няма налична ценова листа.",error:"Ценовата листа временно не е достъпна. Моля, опитайте отново.",retry:"Опитайте отново"},
+    en: {vat:"VAT",test:"TEST DATA — NOT OFFICIAL PRICES",loading:"Loading the price list…",empty:"No price list is available yet.",error:"The price list is temporarily unavailable. Please try again.",retry:"Try again"},
+    ru: {vat:"НДС",test:"ТЕСТОВЫЕ ДАННЫЕ — НЕ ОФИЦИАЛЬНЫЕ ЦЕНЫ",loading:"Загрузка прайс-листа…",empty:"Прайс-лист пока отсутствует.",error:"Прайс-лист временно недоступен. Повторите попытку.",retry:"Повторить"},
+    ro: {vat:"TVA",test:"DATE DE TEST — NU SUNT PREȚURI OFICIALE",loading:"Se încarcă lista de prețuri…",empty:"Lista de prețuri nu este încă disponibilă.",error:"Lista de prețuri nu este disponibilă momentan. Încercați din nou.",retry:"Încercați din nou"}
   };
   const locales = {bg:"bg-BG",en:"en-GB",ru:"ru-RU",ro:"ro-RO"};
   const language = () => Object.hasOwn(copy,document.documentElement.lang) ? document.documentElement.lang : "bg";
@@ -49,7 +49,6 @@
   function render() {
     const lang = language(), labels = copy[lang], locale = locales[lang];
     testLabelEl.textContent = labels.test;
-    document.getElementById("price-base-heading").textContent = labels.base;
     document.getElementById("price-vat-heading").textContent = labels.vat;
     retryEl.textContent = labels.retry;
     rowsEl.replaceChildren();
@@ -76,7 +75,6 @@
       product.setAttribute("role","rowheader");
       product.textContent = item.description;
       row.append(product);
-      textCell(row,"price-base",labels.base,item.loadingBaseName);
       textCell(row,"price-unit",t("Мярка"),item.unitOfMeasure);
       textCell(row,"price-number",t("Цена"),format(item.price));
       textCell(row,"price-number",t("Акциз"),format(item.excise));
