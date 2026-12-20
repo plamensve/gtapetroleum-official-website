@@ -103,20 +103,14 @@
 }
 
 /* Live price list: preserve the design and show a distinct preview state. */
-.wholesale-table{min-width:1110px}
-.wholesale-table thead th:first-child{width:24%}
-.wholesale-table thead th:nth-child(2){width:17%}
-.wholesale-table thead th:nth-child(3){text-align:left}
-.wholesale-table tbody td.price-base{white-space:normal;overflow-wrap:anywhere;color:#42645e;font-size:12.5px}
+.wholesale-table{min-width:1040px}
+.wholesale-table thead th:first-child{width:34%}
 .price-test-label{background:#fff0c8;color:#684608;border:0;border-radius:4px;padding:6px 9px;margin-bottom:9px;font-size:11.5px;line-height:1.4;white-space:normal}
 .price-load-state{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:32px 24px;text-align:center;color:#41615b;font-size:14px;min-height:110px}
 .price-load-state[hidden],.price-retry[hidden],.price-table-scroll[hidden]{display:none!important}
 .price-retry{min-height:40px;padding:10px 15px}
 @media screen and (max-width:1200px){
   .wholesale-table{min-width:0}
-  .wholesale-table tbody td.price-base{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:8px;white-space:normal;font-size:13px;border-bottom:1px solid #e4efec;padding-bottom:8px}
-  .price-base .mobile-price-label{margin:0}
-  .price-base .price-value{text-align:right;overflow-wrap:anywhere}
 }
 @media print{
   .wholesale-table{min-width:0!important}
