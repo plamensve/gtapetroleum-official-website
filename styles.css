@@ -661,3 +661,27 @@ html:not([lang="bg"]) .expertise-strip-inner{flex-wrap:wrap;justify-content:cent
   .fact>span{overflow-wrap:anywhere}
   .expertise-strip span:not(.strip-star){white-space:normal;text-align:center}
 }
+
+/* Footer — brand and complete contact information in one column. */
+.footer-main{grid-template-columns:minmax(0,1.9fr) minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,76px);align-items:start}
+.footer-brand{min-width:0}
+.footer-brand>a{display:inline-block;max-width:100%}
+.footer-brand img{display:block;width:360px;max-width:100%;height:auto}
+.footer-contacts{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:16px;color:#4b7770;font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.footer-contact{display:grid;gap:3px}
+.footer-contact strong{color:#016c68;font-size:12px}
+.footer-contact address{font-style:normal}
+.footer-contact a,.footer-email{width:fit-content;max-width:100%;color:#016c68;font-weight:600}
+.footer-contacts a:hover{text-decoration:underline;text-underline-offset:3px}
+.footer-brand p{margin:18px 0 0;max-width:360px}
+.footer-column:last-child{grid-column:auto}
+@media(max-width:680px){
+  .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}
+  .footer-brand{grid-column:1 / -1}
+  .footer-brand img{width:300px}
+  .footer-contacts{font-size:14px;gap:16px}
+  .footer-contact a,.footer-email{display:inline-flex;align-items:center;min-height:36px}
+  .footer-column{gap:10px}
+  .footer-column strong{margin-bottom:5px}
+  .footer-column a{font-size:13px}
+}
