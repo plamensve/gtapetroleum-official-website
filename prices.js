@@ -10,15 +10,14 @@
   const stateEl = document.getElementById("price-load-state");
   const statusEl = document.getElementById("price-status");
   const retryEl = document.getElementById("price-retry");
-  const testLabelEl = document.getElementById("price-test-label");
-  if (!rowsEl || !region || !dateEl || !stateEl || !statusEl || !retryEl || !testLabelEl) return;
+  if (!rowsEl || !region || !dateEl || !stateEl || !statusEl || !retryEl) return;
 
   const copy = {
-    bg: {vat:"ДДС",test:"ТЕСТОВИ ДАННИ — НЕ СА ОФИЦИАЛНИ ЦЕНИ",loading:"Зареждане на ценовата листа…",empty:"Все още няма налична ценова листа.",error:"Ценовата листа временно не е достъпна. Моля, опитайте отново.",retry:"Опитайте отново"},
-    en: {vat:"VAT",test:"TEST DATA — NOT OFFICIAL PRICES",loading:"Loading the price list…",empty:"No price list is available yet.",error:"The price list is temporarily unavailable. Please try again.",retry:"Try again"},
-    ru: {vat:"НДС",test:"ТЕСТОВЫЕ ДАННЫЕ — НЕ ОФИЦИАЛЬНЫЕ ЦЕНЫ",loading:"Загрузка прайс-листа…",empty:"Прайс-лист пока отсутствует.",error:"Прайс-лист временно недоступен. Повторите попытку.",retry:"Повторить"},
-    ro: {vat:"TVA",test:"DATE DE TEST — NU SUNT PREȚURI OFICIALE",loading:"Se încarcă lista de prețuri…",empty:"Lista de prețuri nu este încă disponibilă.",error:"Lista de prețuri nu este disponibilă momentan. Încercați din nou.",retry:"Încercați din nou"},
-    uk: {vat:"ПДВ",test:"ТЕСТОВІ ДАНІ — НЕ ОФІЦІЙНІ ЦІНИ",loading:"Завантаження прайс-листа…",empty:"Прайс-лист ще відсутній.",error:"Прайс-лист тимчасово недоступний. Спробуйте ще раз.",retry:"Спробуйте ще раз"}
+    bg: {vat:"ДДС",loading:"Зареждане на ценовата листа…",empty:"Все още няма налична ценова листа.",error:"Ценовата листа временно не е достъпна. Моля, опитайте отново.",retry:"Опитайте отново"},
+    en: {vat:"VAT",loading:"Loading the price list…",empty:"No price list is available yet.",error:"The price list is temporarily unavailable. Please try again.",retry:"Try again"},
+    ru: {vat:"НДС",loading:"Загрузка прайс-листа…",empty:"Прайс-лист пока отсутствует.",error:"Прайс-лист временно недоступен. Повторите попытку.",retry:"Повторить"},
+    ro: {vat:"TVA",loading:"Se încarcă lista de prețuri…",empty:"Lista de prețuri nu este încă disponibilă.",error:"Lista de prețuri nu este disponibilă momentan. Încercați din nou.",retry:"Încercați din nou"},
+    uk: {vat:"ПДВ",loading:"Завантаження прайс-листа…",empty:"Прайс-лист ще відсутній.",error:"Прайс-лист тимчасово недоступний. Спробуйте ще раз.",retry:"Спробуйте ще раз"}
   };
   const locales = {bg:"bg-BG",en:"en-GB",ru:"ru-RU",ro:"ro-RO",uk:"uk-UA"};
   const language = () => Object.hasOwn(copy,document.documentElement.lang) ? document.documentElement.lang : "bg";
@@ -56,7 +55,6 @@
   }
   function render() {
     const lang = language(), labels = copy[lang], locale = locales[lang];
-    testLabelEl.textContent = labels.test;
     document.getElementById("price-vat-heading").textContent = labels.vat;
     retryEl.textContent = labels.retry;
     rowsEl.replaceChildren();
