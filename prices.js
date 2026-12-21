@@ -38,6 +38,13 @@
     cell.append(caption, content);
     row.append(cell);
   }
+  function formatUnit(value, lang) {
+    const unit = value.trim().replace(/\s+/g, " ").toLowerCase();
+    const latin = lang === "en" || lang === "ro";
+    if (unit === "кубичен метър") return latin ? "€/1000 l" : "€/1000 л.";
+    if (unit === "тон") return latin ? "€/1000 kg" : "€/1000 кг.";
+    return lang === "uk" ? t(value) : value;
+  }
   function isValidList(value) {
     if (!value || value.currency !== "EUR" || !/^\d{4}-\d{2}-\d{2}$/.test(value.valid_from) ||
         !Array.isArray(value.prices) || !value.prices.length) return false;
@@ -76,7 +83,7 @@
       product.setAttribute("role","rowheader");
       product.textContent = lang === "uk" ? t(item.description) : item.description;
       row.append(product);
-      textCell(row,"price-unit",t("Мярка"),lang === "uk" ? t(item.unitOfMeasure) : item.unitOfMeasure);
+      textCell(row,"price-unit",t("Мярка"),formatUnit(item.unitOfMeasure, lang));
       textCell(row,"price-number",t("Цена"),format(item.price));
       textCell(row,"price-number",t("Акциз"),format(item.excise));
       textCell(row,"price-number",t("Данъчна основа"),format(item.taxBase));
