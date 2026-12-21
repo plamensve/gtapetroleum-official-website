@@ -7,7 +7,7 @@ const sizes=[320,360,375,390,393,412,414,430,440,480,600,680,681,768,820,821,844
 const languages=['bg','en','ru','ro','uk'];
 function add(text,fn){const b=document.createElement('button');b.textContent=text;b.onclick=fn;document.querySelector('#tools').append(b)}
 function view(w){frame.width=w;frame.height=w===844?390:w===390?844:760}
-for(const page of ['index.html','цени-на-едро/','лицензи-и-документи/'])add(page,()=>{result.textContent='Loading '+page;frame.src='./'+page+'?lang=bg';frame.onload=()=>result.textContent='Ready '+page});
+for(const page of ['index.html','цени-на-едро/','лицензи-и-документи/'])add(page,()=>{result.textContent='Loading '+page;frame.src='./'+page+'?lang=bg&review=satellite';frame.onload=()=>result.textContent='Ready '+page});
 for(const w of [320,360,390,414,440,768,820,844,1024,1201,1366,2096])add(String(w),()=>view(w));
 for(const [title,sel] of Object.entries({Hero:'.hero',Strip:'.expertise-strip',Companies:'#companies',Services:'#services',Base:'#base',Map:'#base-location',Footer:'.footer',Prices:'.wholesale-card',Docs:'.license-tabs'}))add(title,()=>frame.contentDocument.querySelector(sel)?.scrollIntoView({behavior:'instant'}));
 function lang(code){const el=frame.contentDocument.getElementById('site-language');el.value=code;el.dispatchEvent(new Event('change'))}
