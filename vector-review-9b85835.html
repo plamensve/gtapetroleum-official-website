@@ -1,6 +1,39 @@
-<!doctype html><html lang="bg"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Преглед на фоновете</title>
+<!doctype html><html lang="bg"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>Преглед на футъра</title>
 <style>body{display:flex;gap:12px;background:#ddd}iframe{height:860px;flex:none;border:none;background:white}</style>
-<iframe title="Начало" width="390" src="./?review=4.3#base-location"></iframe>
-<iframe title="Цени" width="360" src="./цени-на-едро/?review=4.3"></iframe>
-<iframe title="Документи" width="440" src="./лицензи-и-документи/?review=4.3#reserve-panel"></iframe>
-</html>
+<iframe title="Начало" width="390" src="./?review=4.4#footer"></iframe>
+<iframe title="Цени" width="360" src="./цени-на-едро/?review=4.4#footer"></iframe>
+<iframe title="Документи" width="440" src="./лицензи-и-документи/?review=4.4#footer"></iframe>
+
+<div><button id="test">Check footer</button><pre id="report"></pre></div>
+<script>
+document.querySelector('#test').onclick=async()=>{
+ const report=document.querySelector('#report'),errors=new Set();
+ let tests=0;
+ for(const f of document.querySelectorAll('iframe')){
+ const d=f.contentDocument,w=f.width,selector=d.querySelector('#site-language'),language=selector.value;
+ function setLang(code){selector.value=code;selector.dispatchEvent(new Event('change'))}
+ for(const width of [320,360,375,390,440,600,680,681,768,820,900,1024,1025,1200,1366,1920]){
+ f.width=width;
+ await new Promise(resolve=>requestAnimationFrame(resolve));
+ for(const code of ['bg','en','ru','ro','uk']){
+ setLang(code);
+ const footer=d.querySelector('.footer-main');
+ const boxes=[...footer.children].map(c=>c.getBoundingClientRect());
+ const fail=m=>errors.add(f.title+' '+width+' '+code+' '+m);
+ if(boxes.length!==4||!footer.querySelector('.footer-brand > .footer-logo + p'))fail('structure');
+ for(const e of footer.querySelectorAll('a, address, strong, p, .footer-column, .footer-brand, .footer-contacts')){
+ const r=e.getBoundingClientRect();
+ if(r.left< -1||r.right>d.documentElement.clientWidth+1||(e.clientWidth&&e.scrollWidth>e.clientWidth+1))fail('overflow '+e.className)
+ }
+ if(width>1024&&boxes.some((r,i)=>i>0&&r.left<boxes[i-1].right-1))fail('desktop');
+ if(width<=680&&boxes[1].top<boxes[0].bottom-1)fail('mobile');
+ if(width>=681&&width<=1024&&boxes[1].left<boxes[0].right-1)fail('tablet');
+ tests++;
+ }
+ }
+ f.width=w;setLang(language);
+ report.textContent=tests+' / '+errors.size+' errors\n'+[...errors].slice(0,4).join('\n');
+ }
+ for(const f of document.querySelectorAll('iframe'))f.contentDocument.querySelector('footer').scrollIntoView({behavior:'instant'});
+}
+</script></html>
