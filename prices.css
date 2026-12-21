@@ -122,7 +122,7 @@
   .price-breadcrumb{flex-wrap:wrap}
   .wholesale-table tbody tr,.price-contact>*,.price-load-state>*,.wholesale-card-head>*{min-width:0;overflow-wrap:anywhere}
   .mobile-price-label{font-size:12px}
-  .wholesale-table tbody td.price-number{display:flex;flex-direction:column;justify-content:space-between}
+  .wholesale-table tbody tr td.price-number{display:flex;text-align:left;flex-direction:column;justify-content:space-between}
   .price-retry{min-height:44px}
   .price-test-label{max-width:100%}
 }

@@ -838,3 +838,37 @@ h1,h2,h3,h4,.eyebrow,.btn,.company-tags span,.contact-links a,.footer-column a{o
   .mobile-nav,.language-options{max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px)}
   .mobile-nav{padding-block:4px 12px}
 }
+
+/* Industrial line drawings stay behind the content and fade towards the text. */
+.about-section,.companies-section,.services-section,.contacts-section,.wholesale-main,.documents-main{
+  position:relative;isolation:isolate
+}
+.about-section::before,.companies-section::before,.services-section::before,.contacts-section::before,
+.wholesale-main::before,.documents-main::before,.wholesale-main::after,.documents-main::after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  top:0;right:0;width:min(42vw,610px);aspect-ratio:640/300;
+  background:url("./assets/terminal-outline.svg") right center/contain no-repeat;opacity:.085
+}
+.about-section::before,.contacts-section::before,.wholesale-main::after,.documents-main::after{
+  inset:auto auto 0 0;width:min(29vw,420px);aspect-ratio:460/430;
+  background-image:url("./assets/pipeline-outline.svg");opacity:.065
+}
+.services-section::before{width:min(36vw,490px);opacity:.07}
+@media(max-width:900px){
+  .companies-section::before,.services-section::before,.wholesale-main::before,.documents-main::before{
+    width:min(50vw,340px);opacity:.072
+  }
+  .about-section::before,.contacts-section::before,.wholesale-main::after,.documents-main::after{
+    width:min(35vw,240px);opacity:.06
+  }
+}
+@media(max-width:600px){
+  .companies-section::before,.services-section::before,.wholesale-main::before,.documents-main::before{
+    width:min(51vw,225px);opacity:.085
+  }
+  .about-section::before,.contacts-section::before{inset:0 auto auto 0;opacity:.052}
+}
+@media print,(forced-colors:active){
+  .about-section::before,.companies-section::before,.services-section::before,.contacts-section::before,
+  .wholesale-main::before,.documents-main::before,.wholesale-main::after,.documents-main::after{display:none}
+}

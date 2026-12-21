@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 430" fill="none" stroke="#016c68" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2=".6">
+      <stop stop-color="white"/><stop offset=".62" stop-color="white" stop-opacity=".75"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edge"><path stroke="none" fill="url(#fade)" d="M0 0h460v430H0z"/></mask>
+    <g id="flange">
+      <path d="M-5-17h10v34H-5zM0-17v34M-9-13H9M-9 13H9"/>
+    </g>
+  </defs>
+  <g mask="url(#edge)">
+    <path d="M-5 30h134a80 80 0 0 1 80 80v65a56 56 0 0 0 56 56h196M-5 52h134a58 58 0 0 1 58 58v65a78 78 0 0 0 78 78h196"/>
+    <path d="M-5 89h119a36 36 0 0 1 36 36v149a64 64 0 0 0 64 64h247M-5 111h119a14 14 0 0 1 14 14v149a86 86 0 0 0 86 86h247"/>
+    <path d="M-5 154h45a42 42 0 0 1 42 42v235M-5 176h45a20 20 0 0 1 20 20v235"/>
+    <use href="#flange" x="89" y="41"/><use href="#flange" x="56" y="100"/>
+    <use href="#flange" transform="translate(198 140) rotate(90)"/><use href="#flange" transform="translate(71 223) rotate(90)"/>
+    <use href="#flange" transform="translate(139 170) rotate(90)"/><use href="#flange" transform="translate(139 262) rotate(90)"/>
+    <use href="#flange" x="274" y="349"/><use href="#flange" x="309" y="242"/>
+    <circle cx="71" cy="299" r="31"/><circle cx="71" cy="299" r="24"/><circle cx="71" cy="299" r="6"/>
+    <path d="m54 282 13 13m8 8 13 13m-34 0 13-13m8-8 13-13M40 299H22m80 0h18M71 268v-14m0 76v14"/>
+    <path d="M0 41h129a69 69 0 0 1 69 69v65a67 67 0 0 0 67 67h195M0 100h114a25 25 0 0 1 25 25v149a75 75 0 0 0 75 75h246" stroke-dasharray="15 7 3 7" stroke-width="1"/>
+  </g>
+</svg>
