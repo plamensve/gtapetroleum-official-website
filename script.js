@@ -53,6 +53,51 @@
     servicesToggle.hidden = false;
   }
 
+  // Recreate the embedded map after a settled layout or pixel-ratio change.
+  // Some cross-origin map frames keep their old internal viewport on resize.
+  const mapPanel = document.querySelector(".base-location-map");
+  if (mapPanel) {
+    let frame = mapPanel.querySelector("iframe");
+    const dimensions = () => ({
+      width: mapPanel.clientWidth,
+      height: mapPanel.clientHeight,
+      ratio: window.devicePixelRatio || 1
+    });
+    let last = dimensions();
+    let pending;
+    function refreshMap() {
+      if (!frame || document.fullscreenElement) return;
+      clearTimeout(pending);
+      pending = setTimeout(() => {
+        if (document.fullscreenElement) return;
+        const next = dimensions();
+        if (!next.width || !next.height) return;
+        if (Math.abs(next.width - last.width) < 2 &&
+            Math.abs(next.height - last.height) < 2 && next.ratio === last.ratio) return;
+        last = next;
+        const replacement = frame.cloneNode(false);
+        frame.replaceWith(replacement);
+        frame = replacement;
+      }, 400);
+    }
+    if ("ResizeObserver" in window) {
+      const resizeObserver = new ResizeObserver(refreshMap);
+      resizeObserver.observe(mapPanel);
+    }
+    window.addEventListener("resize", refreshMap, { passive: true });
+    document.addEventListener("fullscreenchange", refreshMap);
+    if (window.matchMedia) {
+      function watchPixelRatio() {
+        const query = window.matchMedia("(resolution: " + (window.devicePixelRatio || 1) + "dppx)");
+        if (query.addEventListener) query.addEventListener("change", () => {
+          refreshMap();
+          watchPixelRatio();
+        }, { once: true });
+      }
+      watchPixelRatio();
+    }
+  }
+
   function updateHeader() {
     if (header) header.classList.toggle("is-scrolled", window.scrollY > 24);
   }
