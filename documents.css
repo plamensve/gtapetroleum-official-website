@@ -106,3 +106,35 @@
   .document-panel{grid-template-columns:minmax(0,1fr)}
   .documents-breadcrumb,.price-breadcrumb{flex-wrap:wrap}
 }
+
+/* Keep document scans, tab labels and actions inside their columns. */
+.document-panel>*,.document-preview,.document-actions,.brochure-actions,.brochure-toolbar,.document-tab span{min-width:0;max-width:100%}
+.document-preview,.document-actions,.brochure-panel,.brochure-actions,.document-tab{grid-template-columns:minmax(0,1fr)}
+.document-preview img,.brochure-panel .document-preview img{max-width:100%}
+.document-preview span,.document-tab,.license-tab,.document-meta dt,.document-meta dd{overflow-wrap:anywhere}
+.license-tab,.document-tab{min-height:44px}
+@media(max-width:1100px){
+  .license-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .license-tab{padding:10px 8px;line-height:1.45}
+  .document-tab{padding:10px}
+  .brochure-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .license-tabs,.brochure-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .license-tab{border:1px solid #d6e7e2;border-radius:8px;background:#fff;font-size:13px;color:#365f59}
+  .license-tab[aria-selected="true"]{border:1px solid #016c68;border-radius:8px;background:#016c68;color:#fff}
+  .document-meta dt,.document-meta dd{font-size:13px}
+  .document-actions .btn,.brochure-actions .btn{width:100%;padding-inline:12px;gap:8px;min-height:48px}
+  .brochure-toolbar{grid-template-columns:minmax(0,1fr)}
+  .document-preview span{font-size:13px;text-align:center}
+}
+@media(max-width:480px){
+  .document-meta>div{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;padding-block:10px}
+  .document-meta dd{text-align:left;font-size:14px}
+  .document-panel{padding:14px}
+  .document-details h3{font-size:1.3rem}
+}
+@media(max-width:359px){
+  .license-tabs{grid-template-columns:minmax(0,1fr)}
+  .document-tab{padding:9px 7px}
+}

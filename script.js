@@ -29,7 +29,7 @@
       }
     });
     document.addEventListener("click", (event) => {
-      if (!menu.hidden && !header.contains(event.target)) setMenuOpen(false);
+      if (!menu.hidden && !menu.contains(event.target) && !button.contains(event.target)) setMenuOpen(false);
     });
     window.addEventListener("resize", () => {
       if (window.innerWidth > 1200 && !menu.hidden) setMenuOpen(false);
@@ -61,7 +61,8 @@
     const dimensions = () => ({
       width: mapPanel.clientWidth,
       height: mapPanel.clientHeight,
-      ratio: window.devicePixelRatio || 1
+      ratio: window.devicePixelRatio || 1,
+      stacked: window.innerWidth <= 820
     });
     let last = dimensions();
     let pending;
@@ -73,9 +74,11 @@
         const next = dimensions();
         if (!next.width || !next.height) return;
         if (Math.abs(next.width - last.width) < 2 &&
-            Math.abs(next.height - last.height) < 2 && next.ratio === last.ratio) return;
+            Math.abs(next.height - last.height) < 2 && next.ratio === last.ratio && next.stacked === last.stacked) return;
         last = next;
         const replacement = frame.cloneNode(false);
+        replacement.width = String(next.width);
+        replacement.height = String(next.height);
         frame.replaceWith(replacement);
         frame = replacement;
       }, 400);
