@@ -45,6 +45,7 @@ for(width of sizes){
   }
   if(q('.base-location-map')){
    const map=q('.base-location-map'),f=map.querySelector('iframe'),box=f.getBoundingClientRect();
+   if(new URL(f.src).searchParams.get('t')!=='h')log('satellite mode');
    if(Math.abs(box.width-map.clientWidth)>1||Math.abs(box.height-map.clientHeight)>1||box.height<300)log('map');
    const stars=all('.strip-star').filter(e=>e.offsetWidth).map(e=>e.getBoundingClientRect());
    if(width<=950&&(stars.length!==2||Math.abs(stars[0].x-stars[1].x)>1||stars[0].y===stars[1].y))log('stars');
