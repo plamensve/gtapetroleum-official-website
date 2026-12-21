@@ -872,3 +872,53 @@ h1,h2,h3,h4,.eyebrow,.btn,.company-tags span,.contact-links a,.footer-column a{o
   .about-section::before,.companies-section::before,.services-section::before,.contacts-section::before,
   .wholesale-main::before,.documents-main::before,.wholesale-main::after,.documents-main::after{display:none}
 }
+
+/* Reuse the two line drawings without changing card or grid dimensions. */
+@media screen and (forced-colors:none){
+  .value-card:nth-child(2),.base-location-info,.contact-card-dark,.prices-panel{isolation:isolate}
+  .price-contact,.document-panel{position:relative;isolation:isolate}
+  .hero-stage::before,.value-card:nth-child(2)::before,.services-section::after,
+  .base-location-info::before,.prices-panel::after,.contact-card-dark::before,
+  .price-contact::before,.document-panel::before{
+    content:"";position:absolute;pointer-events:none;z-index:-1;
+    inset:0 0 auto auto;width:min(55%,270px);height:auto;max-height:100%;
+    aspect-ratio:640/300;background:url("./assets/terminal-outline.svg") right top/contain no-repeat;
+    opacity:.095
+  }
+  .hero-stage::before,.services-section::after,.base-location-info::before,.document-panel::before{
+    background-image:url("./assets/pipeline-outline.svg");aspect-ratio:460/430
+  }
+  .hero-stage::before{
+    inset:0 auto auto 0;width:min(30%,450px);z-index:0;filter:brightness(0) invert(1);opacity:.085
+  }
+  .services-section::after{
+    inset:auto auto 0 0;width:min(30%,410px);opacity:.072
+  }
+  .base-location-info::before{
+    width:min(45%,190px);transform:scaleX(-1);opacity:.066
+  }
+  .prices-panel::after{
+    inset:auto 24% 0 auto;border:0;border-radius:0;width:42%;opacity:.11;
+    background-position:right bottom
+  }
+  .contact-card-dark::before{
+    width:min(60%,350px);filter:brightness(0) invert(1);opacity:.135
+  }
+  .price-contact::before{right:22%;bottom:0;top:auto;width:32%;background-position:right bottom}
+  .document-panel::before{inset:auto auto 0 0;width:min(30%,300px);opacity:.055;background-position:left bottom}
+}
+@media screen and (max-width:900px) and (forced-colors:none){
+  .hero-stage::before{width:min(44%,290px);opacity:.07}
+  .services-section::after{width:42%}
+  .base-location-info::before{width:min(32%,162px);opacity:.058}
+  .prices-panel::after{width:49%;right:17%;opacity:.09}
+  .price-contact::before{right:8%}
+  .document-panel::before{inset:0 0 auto auto;transform:scaleX(-1);width:min(33%,190px);background-position:left top}
+}
+@media screen and (max-width:680px) and (forced-colors:none){
+  .value-card:nth-child(2)::before{width:min(53%,210px)}
+  .prices-panel::after,.price-contact::before{
+    inset:0 0 auto auto;width:55%;background-position:right top;opacity:.08
+  }
+  .contact-card-dark::before{width:54%;opacity:.105}
+}
