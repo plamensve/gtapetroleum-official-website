@@ -949,3 +949,7 @@ h1,h2,h3,h4,.eyebrow,.btn,.company-tags span,.contact-links a,.footer-column a{o
   }
   .contact-card-dark::before{width:54%;opacity:.105}
 }
+
+/* External map privacy notice */
+.map-privacy-note{grid-column:1/-1;margin:0;padding:12px 20px;font-size:.81rem;line-height:1.55;color:#385c56;background:#edf6f3;overflow-wrap:anywhere}
+.map-privacy-note a{text-decoration:underline;text-underline-offset:3px}

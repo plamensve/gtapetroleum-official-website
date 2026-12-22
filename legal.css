@@ -1,0 +1,16 @@
+/* Legal pages use GTA's shared header/footer and colours. */
+.legal-main{padding:42px 0 80px;background:var(--paper)}
+.legal-container{max-width:1000px}
+.legal-breadcrumb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.875rem;color:#406c65;margin-bottom:32px}
+.legal-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.legal-heading{margin:0 0 30px}
+.legal-heading h1{font-size:clamp(2rem,4.5vw,3.8rem);line-height:1.12;color:#016c68;margin:0 0 12px;overflow-wrap:anywhere}
+.legal-heading p{color:#60716c;font-size:.9rem;margin:0}
+.legal-card{background:#fff;border:1px solid #d5eae5;border-radius:22px;padding:clamp(22px,5vw,48px);box-shadow:0 16px 48px rgba(0,83,79,.06);overflow-wrap:anywhere}
+.legal-section+.legal-section{border-top:1px solid #e1ece9;padding-top:24px;margin-top:24px}
+.legal-section h2{color:#064945;font-size:clamp(1.2rem,2.4vw,1.55rem);line-height:1.3;letter-spacing:-.02em;margin:0 0 12px}
+.legal-section p{font-size:1rem;line-height:1.75;color:#294a44;margin:0 0 12px}
+.legal-section p:last-child{margin-bottom:0}
+.legal-section a{color:#016c68;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.legal-links{display:flex;flex-wrap:wrap;gap:8px 24px;padding-left:1.1rem;margin:0}
+@media(max-width:680px){.legal-main{padding:24px 0 48px}.legal-container{width:calc(100% - 32px)}.legal-breadcrumb{margin-bottom:22px}.legal-card{border-radius:16px;padding:20px}.legal-section+.legal-section{margin-top:20px;padding-top:20px}}
