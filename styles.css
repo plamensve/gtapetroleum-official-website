@@ -97,12 +97,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #7fbd18;outline-offset:4p
 .hero-facts{position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.14);margin-top:6px}
 .fact{display:flex;gap:10px;justify-content:center;align-items:center;padding:29px 20px 34px;border-right:1px solid rgba(255,255,255,.1)}
 .fact:first-child{justify-content:flex-start;padding-left:0}
-.fact:last-child{border-right:none;justify-content:flex-end;padding-right:0}
+.fact:last-child{border-right:none;justify-content:center;padding-right:20px}
 .fact>strong{font:800 clamp(1.7rem,2.8vw,2.3rem)/1 Manrope,Arial,sans-serif;letter-spacing:-.065em;color:#fff;white-space:nowrap}
 .fact>strong span{color:var(--lime)}
 .fact>span{color:#b4c8c0;font-size:11px;line-height:1.45;max-width:130px}
 .fact-location-mark{font-size:35px;color:var(--lime);line-height:1}
-.fact-location{justify-content:space-between;gap:10px}
+.fact-location{justify-content:center;gap:10px}
 .fact-location div{display:flex;flex-direction:column;align-items:flex-start}
 .fact-location div strong{font:800 16px Manrope,Arial,sans-serif;white-space:nowrap;color:#fff}
 .fact-location div span{font-size:11px;color:#b4c8c0}
