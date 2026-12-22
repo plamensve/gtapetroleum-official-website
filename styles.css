@@ -953,3 +953,53 @@ h1,h2,h3,h4,.eyebrow,.btn,.company-tags span,.contact-links a,.footer-column a{o
 /* External map privacy notice */
 .map-privacy-note{grid-column:1/-1;margin:0;padding:12px 20px;font-size:.81rem;line-height:1.55;color:#385c56;background:#edf6f3;overflow-wrap:anywhere}
 .map-privacy-note a{text-decoration:underline;text-underline-offset:3px}
+
+
+/* Compact contact strip and a photo-first hero for phones. */
+.topline-address-short{display:none}
+@media (max-width:760px){
+  .topline-inner.container{width:calc(100% - 32px);min-height:0;padding:4px 0}
+  .topline-contact{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0 12px;width:100%;align-items:center}
+  .topline-contact a,.topline-contact a:first-child{min-height:25px;padding:3px 0;font-size:11.5px;line-height:1.35;letter-spacing:0;gap:6px;white-space:nowrap;min-width:0}
+  .topline-contact a:nth-child(even){padding-left:12px;border-left:1px solid rgba(255,255,255,.28)}
+  .topline-contact a svg{width:13px;height:13px;flex-shrink:0}
+  .topline-email,.topline-address{grid-column:auto}
+  .topline-contact .topline-address{padding-bottom:3px}
+  .topline-address-full{display:none}
+  .topline-address-short{display:inline}
+  .header-inner.container{width:calc(100% - 32px);min-height:64px;gap:10px}
+  .brand img{width:clamp(132px,43vw,185px)}
+  .header-actions{gap:7px}
+  .language-trigger{min-width:70px}
+  .hero-stage{display:flex;flex-direction:column;padding-top:0;isolation:isolate}
+  .hero-stage::before{display:none}
+  .hero-photo{order:-1;position:relative;inset:auto;width:100%;height:clamp(178px,55vw,310px);margin:0;overflow:hidden;-webkit-mask-image:none;mask-image:none;z-index:1}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:8% 50%;-webkit-mask-image:none;mask-image:none}
+  .hero-grid.container{width:calc(100% - 40px);min-height:0;display:block;padding:20px 0 16px}
+  .hero-content{padding:0}
+  .hero-content .eyebrow{font-size:10px;line-height:1.35;letter-spacing:.11em;gap:8px;margin:0 0 10px}
+  .hero-content .eyebrow-line{width:20px}
+  .hero h1{font-size:clamp(1.75rem,8vw,3rem);line-height:1.12;letter-spacing:-.045em;text-wrap:initial;margin:0 0 12px}
+  html:not([lang="bg"]) .hero h1{font-size:clamp(1.6rem,7.3vw,2.7rem)}
+  .hero-content>p{font-size:14px;line-height:1.58;margin:0 0 16px}
+  .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .hero-actions .btn{width:100%;min-height:46px;padding:9px 10px;font-size:12px;line-height:1.27;gap:6px;text-align:center;justify-content:center}
+  .hero-proof{margin-top:14px;gap:8px;font-size:11px;line-height:1.4}
+  .hero-proof .proof-icon{width:22px;height:22px}
+  .hero>.container{width:calc(100% - 40px)}
+  .hero-facts{padding-block:0 12px}
+  .fact,.fact:first-child,.fact:last-child{padding-block:12px}
+}
+@media (max-width:350px){
+  .topline-inner.container,.header-inner.container{width:calc(100% - 24px)}
+  .topline-contact{grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:0 6px}
+  .topline-contact a,.topline-contact a:first-child{font-size:10.5px;gap:4px}
+  .topline-contact a:nth-child(even){padding-left:6px}
+  .topline-contact a svg{width:12px;height:12px}
+  .hero-grid.container,.hero>.container{width:calc(100% - 32px)}
+  .hero-actions .btn{font-size:11.5px;padding-inline:7px}
+}
+@media (max-height:500px) and (max-width:760px) and (orientation:landscape){
+  .header-inner.container{min-height:56px}
+  .hero-photo{height:clamp(150px,36vw,230px)}
+}
